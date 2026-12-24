@@ -1,0 +1,44 @@
+---
+id: WMO-No. 582
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated global ocean station system, the general plan and implementation
+    programme 1982-1985
+  type: main
+- language: en
+  script: Latn
+  content: As approved by the seventh session of the IOC Executive Council (Bergen,
+    June 1976) and the fourteenth session of the IOC Executive Committee and the thirty-third
+    session of the WMO Executive Committee
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31417
+docidentifier:
+- content: WMO-No. 582
+  type: WMO
+  primary: true
+docnumber: '582'
+date:
+- type: published
+  at: '1982'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-582
+  webpage: https://library.wmo.int/idurl/4/31417

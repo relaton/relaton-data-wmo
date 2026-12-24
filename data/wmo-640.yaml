@@ -1,0 +1,38 @@
+---
+id: WMO-No. 640
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CMM IX Commission for Marine Meteorology (CMM) - Abridged final version
+    of the ninth session
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41855
+docidentifier:
+- content: WMO-No. 640
+  type: WMO
+  primary: true
+docnumber: '640'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-640
+  webpage: https://library.wmo.int/idurl/4/41855

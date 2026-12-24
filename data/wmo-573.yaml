@@ -1,0 +1,37 @@
+---
+id: WMO-No. 573
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Typhoon operational experiment: a general description'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/46276
+docidentifier:
+- content: WMO-No. 573
+  type: WMO
+  primary: true
+docnumber: '573'
+date:
+- type: published
+  at: '1981'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-573
+  webpage: https://library.wmo.int/idurl/4/46276

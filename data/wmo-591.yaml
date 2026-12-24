@@ -1,0 +1,43 @@
+---
+id: WMO-No. 591
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meteorological aspects of certain processes affecting soil degradation-
+    especially erosion
+  type: main
+- language: en
+  script: Latn
+  content: Report of the CAgM Working group on meteorological factors associated with
+    certain aspects of soil degradation and erosion
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31491
+docidentifier:
+- content: WMO-No. 591
+  type: WMO
+  primary: true
+docnumber: '591'
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-591
+  webpage: https://library.wmo.int/idurl/4/31491

@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 45, Volume II
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the International Symposium on Integrated Global Monitoring
+    of the State of the Biosphere (Volume II)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/45980
+docidentifier:
+- content: GAW Report No. 45, Volume II
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 151
+  type: WMO
+docnumber: '45'
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-45:vol-ii
+  webpage: https://library.wmo.int/idurl/4/45980

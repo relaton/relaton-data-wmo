@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1543
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance on Instrumentation for Calibration Laboratories, including Regional
+    Instrument Centres
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/50468
+docidentifier:
+- content: WMO/TD-No. 1543
+  type: WMO
+  primary: true
+docnumber: '1543'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1543
+  webpage: https://library.wmo.int/idurl/4/50468

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 71
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the third session of the JSC/CCCO Working Group on Satellite
+    Observing Systems For Climate Research
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/44043
+docidentifier:
+- content: WMO/TD-No. 71
+  type: WMO
+  primary: true
+docnumber: '71'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-71
+  webpage: https://library.wmo.int/idurl/4/44043

@@ -1,0 +1,43 @@
+---
+id: WMO-No. 111
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meteorological factors influencing the transport and removal of radioactive
+    debris
+  type: main
+- language: en
+  script: Latn
+  content: Papers presented by W.M.O experts during the 7th Session of the United
+    Nations Scientific Committee on the effects of Atomic Radiation
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/59143
+docidentifier:
+- content: WMO-No. 111
+  type: WMO
+  primary: true
+docnumber: '111'
+date:
+- type: published
+  at: '1961'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-111
+  webpage: https://library.wmo.int/idurl/4/59143

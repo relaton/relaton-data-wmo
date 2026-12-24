@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 171
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A WMO/GAW Expert Workshop on Global Long-term Measurements of Volatile
+    Organic Compounds
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/47478
+docidentifier:
+- content: GAW Report No. 171
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1373
+  type: WMO
+docnumber: '171'
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-171
+  webpage: https://library.wmo.int/idurl/4/47478

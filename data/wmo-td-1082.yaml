@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 1082
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Annual Summary of Global Tropical Cyclone Season 2000
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/52130
+docidentifier:
+- content: WMO/TD-No. 1082
+  type: WMO
+  primary: true
+docnumber: '1082'
+date:
+- type: published
+  at: '2002'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1082
+  webpage: https://library.wmo.int/idurl/4/52130

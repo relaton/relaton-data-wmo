@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 195
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: WMO/GAW Expert Workshop on Global Long-term Measurements of Nitrogen Oxides
+    and Recommendations for GAW Nitrogen Oxides Network
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/60006
+docidentifier:
+- content: GAW Report No. 195
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1570
+  type: WMO
+docnumber: '195'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-195
+  webpage: https://library.wmo.int/idurl/4/60006

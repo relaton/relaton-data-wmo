@@ -1,0 +1,40 @@
+---
+id: WMO/TD-No. 124
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Supplement No. 4 - Catalogue of meteorological training publications and
+    audiovisual aids
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/46318
+docidentifier:
+- content: WMO/TD-No. 124
+  type: WMO
+  primary: true
+docnumber: '124'
+date:
+- type: published
+  at: '1993'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: 4th ed.
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-124
+  webpage: https://library.wmo.int/idurl/4/46318

@@ -1,0 +1,42 @@
+---
+id: WMO-No. 165
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The present situation with regards to the application of numerical methods
+    for routine weather prediction and prospects for the future
+  type: main
+- language: en
+  script: Latn
+  content: Report by the joint CAe/CSM Working Group on Numerical Weather Predictions
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/59566
+docidentifier:
+- content: WMO-No. 165
+  type: WMO
+  primary: true
+docnumber: '165'
+date:
+- type: published
+  at: '1965'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-165
+  webpage: https://library.wmo.int/idurl/4/59566

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 594
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Composite Observing System for the North Atlantic (COSNA) Scientific Evaluation
+    Group: some impact studies carried out with various observing systems'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37220
+docidentifier:
+- content: WMO/TD-No. 594
+  type: WMO
+  primary: true
+docnumber: '594'
+date:
+- type: published
+  at: '1993'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-594
+  webpage: https://library.wmo.int/idurl/4/37220

@@ -1,0 +1,41 @@
+---
+id: GAW Report No. 269
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement-Model Fusion for Global Total Atmospheric Deposition Initiative
+  type: main
+- language: en
+  script: Latn
+  content: Implementation Plan for 2021–2026
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/57670
+docidentifier:
+- content: GAW Report No. 269
+  type: WMO
+  primary: true
+docnumber: '269'
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-269
+  webpage: https://library.wmo.int/idurl/4/57670

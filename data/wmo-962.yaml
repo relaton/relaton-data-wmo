@@ -1,0 +1,47 @@
+---
+id: WMO-No. 962
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sixth WMO Long Term Plan 2004-2011
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28366
+- type: pdf
+  content: https://library.wmo.int/viewer/28366/download?file=wmo_962_en.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO-No. 962
+  type: WMO
+  primary: true
+- content: 978-92-63-10962-0
+  type: ISBN
+docnumber: '962'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '94'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-962
+  webpage: https://library.wmo.int/idurl/4/28366

@@ -1,0 +1,41 @@
+---
+id: GAW Report No. 158
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'JOSIE-2000 Jülich Ozone Sonde Intercomparison Experiment 2000: the 2000
+    WMO international intercomparison of operating procedures for ECC-ozone sondes
+    at the environmental simulation facility at Jülich'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41237
+docidentifier:
+- content: GAW Report No. 158
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1225
+  type: WMO
+docnumber: '158'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-158
+  webpage: https://library.wmo.int/idurl/4/41237

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 723
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An intercomparison of precipitation and surface fluxes from operational
+    NWP analysis/forecast system
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/39754
+docidentifier:
+- content: WMO/TD-No. 723
+  type: WMO
+  primary: true
+docnumber: '723'
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-723
+  webpage: https://library.wmo.int/idurl/4/39754

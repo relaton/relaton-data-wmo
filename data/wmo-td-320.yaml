@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 320
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Models used for forecasting snowmelt and rainfall runoff
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37502
+docidentifier:
+- content: WMO/TD-No. 320
+  type: WMO
+  primary: true
+docnumber: '320'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-320
+  webpage: https://library.wmo.int/idurl/4/37502

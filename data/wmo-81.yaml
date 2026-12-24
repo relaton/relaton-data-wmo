@@ -1,0 +1,38 @@
+---
+id: WMO-No. 81
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Commission for Bibliography and Publications (CBP) - Abridged final report
+    of the second session
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37581
+docidentifier:
+- content: WMO-No. 81
+  type: WMO
+  primary: true
+docnumber: '81'
+date:
+- type: published
+  at: '1958'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-81
+  webpage: https://library.wmo.int/idurl/4/37581

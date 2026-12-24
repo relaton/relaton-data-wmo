@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 65
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Meeting on the Assessment of the Meteorological Aspects of
+    the Fourth Phase of EMEP
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/46241
+docidentifier:
+- content: GAW Report No. 65
+  type: WMO
+  primary: true
+docnumber: '65'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-65
+  webpage: https://library.wmo.int/idurl/4/46241

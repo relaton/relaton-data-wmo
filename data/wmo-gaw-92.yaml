@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 92
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the second WMO Meeting of Experts on the Quality Assurance/Science
+    Activity Centres of the Global Atmosphere Watch
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41282
+docidentifier:
+- content: GAW Report No. 92
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 580
+  type: WMO
+docnumber: '92'
+date:
+- type: published
+  at: '1992'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-92
+  webpage: https://library.wmo.int/idurl/4/41282

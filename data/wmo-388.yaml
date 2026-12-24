@@ -1,0 +1,47 @@
+---
+id: WMO-No. 388
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mulching effects on plant climate and yield
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/30565
+- type: pdf
+  content: https://library.wmo.int/viewer/30565/download?file=wmo_388.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO-No. 388
+  type: WMO
+  primary: true
+- content: 978-92-63-10388-8
+  type: ISBN
+docnumber: '388'
+date:
+- type: published
+  at: '1975'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '107'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-388
+  webpage: https://library.wmo.int/idurl/4/30565

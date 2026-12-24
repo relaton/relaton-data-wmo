@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1222
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CAeM-16 Commission for Aeronautical Meteorology
+  type: main
+- language: en
+  script: Latn
+  content: Abridged Final Report of the Sixteenth Session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56261
+docidentifier:
+- content: WMO-No. 1222
+  type: WMO
+  primary: true
+docnumber: '1222'
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1222
+  webpage: https://library.wmo.int/idurl/4/56261

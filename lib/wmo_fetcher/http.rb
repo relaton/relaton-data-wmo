@@ -25,7 +25,7 @@ module WmoFetcher
       attr_accessor :backend
 
       def get(url, **opts)
-        (backend || NetHttp).get(url, **opts)
+        (backend || NetHttp.new).get(url, **opts)
       end
     end
   end

@@ -1,0 +1,38 @@
+---
+id: WMO-No. 1323
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Provisions for the Transition from the WMO Information System (WIS) 1.0
+    and Global Telecommunication System to WIS 2.0
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69050
+docidentifier:
+- content: WMO-No. 1323
+  type: WMO
+  primary: true
+docnumber: '1323'
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1323
+  webpage: https://library.wmo.int/idurl/4/69050

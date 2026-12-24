@@ -1,0 +1,40 @@
+---
+id: WMO-No. 512
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The compatibility of upper-air data: part I - Research on compatibility
+    of data from radiosondes, rocketsondes and satellites; part II - The compatibility
+    and performance of radiosonde measurements of geopotential height in the lower
+    stratosphere for 1975-76'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31255
+docidentifier:
+- content: WMO-No. 512
+  type: WMO
+  primary: true
+docnumber: '512'
+date:
+- type: published
+  at: '1978'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-512
+  webpage: https://library.wmo.int/idurl/4/31255

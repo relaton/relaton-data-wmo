@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1057
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Migration of satellite receiving stations to the new meteorological satellite
+    digital data broadcast services
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42920
+docidentifier:
+- content: WMO/TD-No. 1057
+  type: WMO
+  primary: true
+docnumber: '1057'
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1057
+  webpage: https://library.wmo.int/idurl/4/42920

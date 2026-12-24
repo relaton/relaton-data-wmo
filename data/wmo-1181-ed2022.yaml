@@ -1,0 +1,40 @@
+---
+id: WMO-No. 1181, 2022 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tropical cyclone operational plan for the South Pacific and South-east
+    Indian Ocean, TCP-24
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43027
+docidentifier:
+- content: WMO-No. 1181, 2022 edition
+  type: WMO
+  primary: true
+docnumber: '1181'
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1181:ed2022
+  webpage: https://library.wmo.int/idurl/4/43027

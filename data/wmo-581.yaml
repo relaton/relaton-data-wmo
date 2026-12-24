@@ -1,0 +1,37 @@
+---
+id: WMO-No. 581
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Review of atmospheric diffusion models for regulatory applications
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31426
+docidentifier:
+- content: WMO-No. 581
+  type: WMO
+  primary: true
+docnumber: '581'
+date:
+- type: published
+  at: '1982'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-581
+  webpage: https://library.wmo.int/idurl/4/31426

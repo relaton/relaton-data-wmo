@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1045
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specialized centres provide up-to-date tropical cyclone, hurricane, typhoon
+    advisories
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43115
+docidentifier:
+- content: WMO/TD-No. 1045
+  type: WMO
+  primary: true
+docnumber: '1045'
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1045
+  webpage: https://library.wmo.int/idurl/4/43115

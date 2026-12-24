@@ -25,3 +25,24 @@ Identifier semantics live in [`Pubid::Wmo`](https://github.com/metanorma/pubid)
 
 Workflows (Deploy/Check index/Crawler/keep-alive/api-ingest) are Cimas-synced
 from relaton/support.
+
+## Population
+
+The corpus was bootstrapped through the gated e-Library walk: the English
+records of the four series (WMO-No., WMO/TD, JCOMM Technical Report, GAW
+Report) were enumerated through the `library.wmo.int` search facets — one
+facet query per series number — and item pages were read for their structured
+metadata (edition, ISBN, page count, authors, PDF link). The site sits behind
+an ALTCHA proof-of-work slider, solved once in a headless browser session;
+the session cookie is reused and requests are paced (the site rate-limits:
+HTTP 429).
+
+Records are keyed by the Pubid::Wmo form of the series number, with the
+volume and year-edition faces where the library carries them. A record that
+belongs to two series heads (a GAW report that is also a WMO-No. / WMO/TD
+document) carries both docidentifiers; the primary id is the series-specific
+head.
+
+`crawler.rb` is the ungated daily half: the Knowledge Hub seed (the GAW
+reports list and the WMO-No. 8 page), writing only ids `data/` does not carry
+yet, then rebuilding `index-v2.yaml` from `data/`.

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 916
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The current and potential use of the output from general circulation models,
+    and other scenario data, to predict changes to hydrological regimes
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37553
+docidentifier:
+- content: WMO/TD-No. 916
+  type: WMO
+  primary: true
+docnumber: '916'
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-916
+  webpage: https://library.wmo.int/idurl/4/37553

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 195
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: WMO International Radiosonde Comparison, U.K. 1984, U.S.A. 1985 :final
+    report
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41654
+docidentifier:
+- content: WMO/TD-No. 195
+  type: WMO
+  primary: true
+docnumber: '195'
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-195
+  webpage: https://library.wmo.int/idurl/4/41654

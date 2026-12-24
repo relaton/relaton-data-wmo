@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1326
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cg-19 World Meteorological Congress
+  type: main
+- language: en
+  script: Latn
+  content: Abridged Final Report of the Nineteenth Session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/67177
+docidentifier:
+- content: WMO-No. 1326
+  type: WMO
+  primary: true
+docnumber: '1326'
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1326
+  webpage: https://library.wmo.int/idurl/4/67177

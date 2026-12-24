@@ -1,0 +1,42 @@
+---
+id: WMO-No. 931
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: JCOMM-I Joint WMO/IOC Technical Commission for Oceanography and Marine
+    Meteorology – First session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report with resolutions and recommendations
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/60333
+docidentifier:
+- content: WMO-No. 931
+  type: WMO
+  primary: true
+docnumber: '931'
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-931
+  webpage: https://library.wmo.int/idurl/4/60333

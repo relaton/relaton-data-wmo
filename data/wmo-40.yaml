@@ -1,0 +1,42 @@
+---
+id: WMO-No. 40
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of observation at sea, part II
+  type: main
+- language: en
+  script: Latn
+  content: Air temperature and humidity, atmospheric pressure, cloud height, wind,
+    rainfall and visibility
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58995
+docidentifier:
+- content: WMO-No. 40
+  type: WMO
+  primary: true
+docnumber: '40'
+date:
+- type: published
+  at: '1955'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-40
+  webpage: https://library.wmo.int/idurl/4/58995

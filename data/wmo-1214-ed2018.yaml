@@ -1,0 +1,43 @@
+---
+id: WMO-No. 1214, 2018 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance on Good Practices for Climate Services User Engagement
+  type: main
+- language: en
+  script: Latn
+  content: Expert Team on User Interface for Climate Services
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55946
+docidentifier:
+- content: WMO-No. 1214, 2018 edition
+  type: WMO
+  primary: true
+docnumber: '1214'
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1214:ed2018
+  webpage: https://library.wmo.int/idurl/4/55946

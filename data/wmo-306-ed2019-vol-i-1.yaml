@@ -1,0 +1,43 @@
+---
+id: WMO-No. 306, Volume I.1, 2019 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manual on Codes, Volume I.1 – International Codes
+  type: main
+- language: en
+  script: Latn
+  content: Annex II to the WMO Technical Regulations
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/35713
+docidentifier:
+- content: WMO-No. 306, Volume I.1, 2019 edition
+  type: WMO
+  primary: true
+docnumber: '306'
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-306:vol-i.1:ed2019
+  webpage: https://library.wmo.int/idurl/4/35713

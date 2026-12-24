@@ -1,0 +1,37 @@
+---
+id: GAW Report No. 281
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Measurements of Non-Methane Hydrocarbons in the Troposphere
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/66281
+docidentifier:
+- content: GAW Report No. 281
+  type: WMO
+  primary: true
+docnumber: '281'
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-281
+  webpage: https://library.wmo.int/idurl/4/66281

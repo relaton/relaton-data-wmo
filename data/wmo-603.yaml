@@ -1,0 +1,41 @@
+---
+id: WMO-No. 603
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Long-range transport of sulphur in the atmosphere and acid rain
+  type: main
+- language: en
+  script: Latn
+  content: Lectures presented at the thirty-third session of the WMO Executive Committee
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31475
+docidentifier:
+- content: WMO-No. 603
+  type: WMO
+  primary: true
+docnumber: '603'
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-603
+  webpage: https://library.wmo.int/idurl/4/31475

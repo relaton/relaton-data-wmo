@@ -1,0 +1,44 @@
+---
+id: WMO-No. 1235, 2019 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance on Environmental Flows
+  type: main
+- language: en
+  script: Latn
+  content: Integrating E-flow Science with Fluvial Geomorphology to Maintain Ecosystem
+    Services
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56718
+docidentifier:
+- content: WMO-No. 1235, 2019 edition
+  type: WMO
+  primary: true
+docnumber: '1235'
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1235:ed2019
+  webpage: https://library.wmo.int/idurl/4/56718

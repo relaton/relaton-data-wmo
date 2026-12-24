@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 212
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Operating Procedures (SOPs) for Spectral Instruments Measuring
+    Spectral Solar Ultraviolet Irradiance
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/51472
+docidentifier:
+- content: GAW Report No. 212
+  type: WMO
+  primary: true
+docnumber: '212'
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-212
+  webpage: https://library.wmo.int/idurl/4/51472

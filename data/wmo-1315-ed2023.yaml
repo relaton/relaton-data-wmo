@@ -1,0 +1,40 @@
+---
+id: WMO-No. 1315, 2023 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Conducting and Reporting on the Verification and Calibration
+    of Discharge Measurement Instruments
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/68884
+docidentifier:
+- content: WMO-No. 1315, 2023 edition
+  type: WMO
+  primary: true
+docnumber: '1315'
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2023'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1315:ed2023
+  webpage: https://library.wmo.int/idurl/4/68884

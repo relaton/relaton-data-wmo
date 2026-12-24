@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 913
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preliminary statement of guidance regarding how well satellite capabilities
+    meet WMO user requirements in several application areas (WMO/TD-No. 193), SAT-21
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42889
+docidentifier:
+- content: WMO/TD-No. 913
+  type: WMO
+  primary: true
+docnumber: '913'
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-913
+  webpage: https://library.wmo.int/idurl/4/42889

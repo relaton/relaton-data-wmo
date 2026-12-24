@@ -1,0 +1,41 @@
+---
+id: WMO-No. 671
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CAS-IX Commission for Atmospheric Sciences
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report of the ninth session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/35615
+docidentifier:
+- content: WMO-No. 671
+  type: WMO
+  primary: true
+docnumber: '671'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-671
+  webpage: https://library.wmo.int/idurl/4/35615

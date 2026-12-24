@@ -1,0 +1,37 @@
+---
+id: WMO-No. 1063
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Climate, Carbon and Coral Reefs
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54540
+docidentifier:
+- content: WMO-No. 1063
+  type: WMO
+  primary: true
+docnumber: '1063'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1063
+  webpage: https://library.wmo.int/idurl/4/54540

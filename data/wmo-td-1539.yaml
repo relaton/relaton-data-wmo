@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1539
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Abstracts - International Workshop on Addressing the Livelihood Crisis
+    of Farmers: Weather and Climate Services'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/60079
+docidentifier:
+- content: WMO/TD-No. 1539
+  type: WMO
+  primary: true
+docnumber: '1539'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1539
+  webpage: https://library.wmo.int/idurl/4/60079

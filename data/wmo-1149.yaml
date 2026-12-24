@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1149
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IBCS-2 Intergovernmental Board on Climate Services – Second session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report with resolutions
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54594
+docidentifier:
+- content: WMO-No. 1149
+  type: WMO
+  primary: true
+docnumber: '1149'
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1149
+  webpage: https://library.wmo.int/idurl/4/54594

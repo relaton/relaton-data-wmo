@@ -1,0 +1,43 @@
+---
+id: GAW Report No. 301
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sixteenth Intercomparison Campaign of the Regional Brewer Calibration Centre
+    Europe
+  type: main
+- language: en
+  script: Latn
+  content: El Arenosillo Atmospheric Sounding Station, Huelva, El Arenosillo Atmospheric
+    Sounding Station, Huelva
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69076
+docidentifier:
+- content: GAW Report No. 301
+  type: WMO
+  primary: true
+docnumber: '301'
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-301
+  webpage: https://library.wmo.int/idurl/4/69076

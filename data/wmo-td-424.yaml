@@ -1,0 +1,41 @@
+---
+id: WMO/TD-No. 424
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Global Energy and Water Cycle Experiment (GEWEX)
+  type: main
+- language: en
+  script: Latn
+  content: Report of the third session of the JSC Scientific Steering Group for GEWEX
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/39850
+docidentifier:
+- content: WMO/TD-No. 424
+  type: WMO
+  primary: true
+docnumber: '424'
+date:
+- type: published
+  at: '1991'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-424
+  webpage: https://library.wmo.int/idurl/4/39850

@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 180
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Towards a Better Knowledge of Umkehr Measurements: a Detailed Study of
+    Data from Thirteen Dobson Intercomparisons'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/47514
+docidentifier:
+- content: GAW Report No. 180
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1456
+  type: WMO
+docnumber: '180'
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-180
+  webpage: https://library.wmo.int/idurl/4/47514

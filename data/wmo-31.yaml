@@ -1,0 +1,38 @@
+---
+id: WMO-No. 31
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Commission for Bibliography and Publications (CBP) - Abridged final report
+    of the first session
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37579
+docidentifier:
+- content: WMO-No. 31
+  type: WMO
+  primary: true
+docnumber: '31'
+date:
+- type: published
+  at: '1954'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-31
+  webpage: https://library.wmo.int/idurl/4/37579

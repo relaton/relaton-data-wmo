@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 315
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the second session of the Steering Group for Very Short Range
+    Forecasting
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42669
+docidentifier:
+- content: WMO/TD-No. 315
+  type: WMO
+  primary: true
+docnumber: '315'
+date:
+- type: published
+  at: '1990'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-315
+  webpage: https://library.wmo.int/idurl/4/42669

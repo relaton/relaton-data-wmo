@@ -1,0 +1,41 @@
+---
+id: JCOMM Technical Report No. 22
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Proceedings of CLIMAR II: Second JCOMM Workshop on Advances in Marine
+    Climatology JCOMM Workshop on Advances in Marine Climatology, 2nd session, Brussels,
+    Belgium, 17-22 November 2003'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41986
+docidentifier:
+- content: JCOMM Technical Report No. 22
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1199
+  type: WMO
+docnumber: '22'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-22
+  webpage: https://library.wmo.int/idurl/4/41986

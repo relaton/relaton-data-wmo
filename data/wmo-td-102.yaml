@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 102
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Executive Council Ad Hoc Group of Experts on Operational
+    Meteorological Aspects Concerning the Emission of Hazardous Materials into the
+    Atmosphere and Atmospheric Emergency Responses
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/45354
+docidentifier:
+- content: WMO/TD-No. 102
+  type: WMO
+  primary: true
+docnumber: '102'
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-102
+  webpage: https://library.wmo.int/idurl/4/45354

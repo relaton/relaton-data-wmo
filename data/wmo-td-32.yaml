@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 32
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the second meeting of the Steering Committee for Long-term Asian
+    Monsoon Studies
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43193
+docidentifier:
+- content: WMO/TD-No. 32
+  type: WMO
+  primary: true
+docnumber: '32'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-32
+  webpage: https://library.wmo.int/idurl/4/43193

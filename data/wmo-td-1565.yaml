@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1565
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: RA VI (Europe) Workshop on Climate Monitoring including the Implementation
+    of Climate Watch Systems
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/68503
+docidentifier:
+- content: WMO/TD-No. 1565
+  type: WMO
+  primary: true
+docnumber: '1565'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1565
+  webpage: https://library.wmo.int/idurl/4/68503

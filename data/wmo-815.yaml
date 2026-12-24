@@ -1,0 +1,41 @@
+---
+id: WMO-No. 815
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CBS-Ext.(94) Commission for Basic Systems – Extraordinary session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report with resolutions and recommendations
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/39606
+docidentifier:
+- content: WMO-No. 815
+  type: WMO
+  primary: true
+docnumber: '815'
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-815
+  webpage: https://library.wmo.int/idurl/4/39606

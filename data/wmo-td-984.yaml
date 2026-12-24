@@ -1,0 +1,41 @@
+---
+id: WMO/TD-No. 984
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Planning Meeting for the Shanghai CLIPS Showcase Project
+  type: main
+- language: en
+  script: Latn
+  content: Heat/health warning system
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43561
+docidentifier:
+- content: WMO/TD-No. 984
+  type: WMO
+  primary: true
+docnumber: '984'
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-984
+  webpage: https://library.wmo.int/idurl/4/43561

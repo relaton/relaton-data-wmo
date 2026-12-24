@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1425
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A Case-study/guidance on the development of long-term daily adjusted temperature
+    datasets
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/52529
+docidentifier:
+- content: WMO/TD-No. 1425
+  type: WMO
+  primary: true
+docnumber: '1425'
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1425
+  webpage: https://library.wmo.int/idurl/4/52529

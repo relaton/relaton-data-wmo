@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 62
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the fourth session of the International Working Group on Data
+    Management for the International Satellite Cloud Climatology Project (ISCCP)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37165
+docidentifier:
+- content: WMO/TD-No. 62
+  type: WMO
+  primary: true
+docnumber: '62'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-62
+  webpage: https://library.wmo.int/idurl/4/37165

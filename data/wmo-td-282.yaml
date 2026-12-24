@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 282
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'WMO/IOC Inter-governmental TOGA Board: report of the second session'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/44850
+docidentifier:
+- content: WMO/TD-No. 282
+  type: WMO
+  primary: true
+docnumber: '282'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-282
+  webpage: https://library.wmo.int/idurl/4/44850

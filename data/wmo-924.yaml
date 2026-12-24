@@ -1,0 +1,41 @@
+---
+id: WMO-No. 924
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: XII-RA II Regional Association II (Asia) – Twelfth session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report with resolutions
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/34182
+docidentifier:
+- content: WMO-No. 924
+  type: WMO
+  primary: true
+docnumber: '924'
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-924
+  webpage: https://library.wmo.int/idurl/4/34182

@@ -1,0 +1,38 @@
+---
+id: WMO-No. 596
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the Technical conference on climate – Africa Actes de la
+    Conférence technique sur le climat – Afrique
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37686
+docidentifier:
+- content: WMO-No. 596
+  type: WMO
+  primary: true
+docnumber: '596'
+date:
+- type: published
+  at: '1982'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-596
+  webpage: https://library.wmo.int/idurl/4/37686

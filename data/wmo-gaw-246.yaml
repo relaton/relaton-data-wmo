@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 246
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thirteenth Intercomparison Campaign of the Regional Brewer Calibration
+    Center Europe
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56918
+docidentifier:
+- content: GAW Report No. 246
+  type: WMO
+  primary: true
+docnumber: '246'
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-246
+  webpage: https://library.wmo.int/idurl/4/56918

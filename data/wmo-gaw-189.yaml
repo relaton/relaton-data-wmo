@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 189
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the MACC/GAW Session on the Near-Real-Time Delivery of the GAW
+    Observations of Reactive Gases
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/47450
+docidentifier:
+- content: GAW Report No. 189
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1527
+  type: WMO
+docnumber: '189'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-189
+  webpage: https://library.wmo.int/idurl/4/47450

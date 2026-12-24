@@ -1,0 +1,38 @@
+---
+id: WMO-No. 563
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the Symposium on the development of multi-media monitoring
+    of environmental pollution
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/35080
+docidentifier:
+- content: WMO-No. 563
+  type: WMO
+  primary: true
+docnumber: '563'
+date:
+- type: published
+  at: '1980'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-563
+  webpage: https://library.wmo.int/idurl/4/35080

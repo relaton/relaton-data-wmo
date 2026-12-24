@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 133
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report on drought and countries affected by drought during 1974-1985
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/44107
+docidentifier:
+- content: WMO/TD-No. 133
+  type: WMO
+  primary: true
+docnumber: '133'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-133
+  webpage: https://library.wmo.int/idurl/4/44107

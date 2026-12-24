@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 1464
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: GCOS Annual Report 2007-2008
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/48212
+docidentifier:
+- content: WMO/TD-No. 1464
+  type: WMO
+  primary: true
+docnumber: '1464'
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1464
+  webpage: https://library.wmo.int/idurl/4/48212

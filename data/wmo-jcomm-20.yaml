@@ -1,0 +1,39 @@
+---
+id: JCOMM Technical Report No. 20
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'JCOMM Ship Observations Team second session: national reports'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41980
+docidentifier:
+- content: JCOMM Technical Report No. 20
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1170
+  type: WMO
+docnumber: '20'
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-20
+  webpage: https://library.wmo.int/idurl/4/41980

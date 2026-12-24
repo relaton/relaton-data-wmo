@@ -1,0 +1,39 @@
+---
+id: GAW Report No. 271
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of Part II of the Eleventh Meeting of the Ozone Research Managers
+    of the Parties to the Vienna Convention for the Protection of the Ozone Layer
+    (Online Meeting, 19-23 July 2021)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/57687
+docidentifier:
+- content: GAW Report No. 271
+  type: WMO
+  primary: true
+docnumber: '271'
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-271
+  webpage: https://library.wmo.int/idurl/4/57687

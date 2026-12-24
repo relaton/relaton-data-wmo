@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 822
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Reports to the twelfth session of the Commission for Climatology, followed
+    by: Report of Meeting of Experts on Climate and Human Health'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37114
+docidentifier:
+- content: WMO/TD-No. 822
+  type: WMO
+  primary: true
+docnumber: '822'
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-822
+  webpage: https://library.wmo.int/idurl/4/37114

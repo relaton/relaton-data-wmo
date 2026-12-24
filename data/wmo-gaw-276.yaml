@@ -1,0 +1,41 @@
+---
+id: GAW Report No. 276
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Izaña Atmospheric Research Center
+  type: main
+- language: en
+  script: Latn
+  content: Activity Report 2019-2020
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58311
+docidentifier:
+- content: GAW Report No. 276
+  type: WMO
+  primary: true
+docnumber: '276'
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-276
+  webpage: https://library.wmo.int/idurl/4/58311

@@ -1,0 +1,39 @@
+---
+id: GAW Report No. 34
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Practical guide for estimating atmospheric pollution potential
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40916
+docidentifier:
+- content: GAW Report No. 34
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 134
+  type: WMO
+docnumber: '34'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-34
+  webpage: https://library.wmo.int/idurl/4/40916

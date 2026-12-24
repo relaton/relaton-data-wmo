@@ -1,0 +1,41 @@
+---
+id: WMO-No. 211
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Polar meteorology
+  type: main
+- language: en
+  script: Latn
+  content: Proceedings of the WMO/ SCAR/ ICPM Symposium on Polar Meteorology
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/59964
+docidentifier:
+- content: WMO-No. 211
+  type: WMO
+  primary: true
+docnumber: '211'
+date:
+- type: published
+  at: '1967'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-211
+  webpage: https://library.wmo.int/idurl/4/59964

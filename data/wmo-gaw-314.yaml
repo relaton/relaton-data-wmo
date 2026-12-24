@@ -1,0 +1,42 @@
+---
+id: GAW Report No. 314
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Integrated Global Greenhouse Gas Information System: Urban Emission Observation
+    and Monitoring Good Research Practice Guidelines'
+  type: main
+- language: en
+  script: Latn
+  content: 2025 edition
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69623
+docidentifier:
+- content: GAW Report No. 314
+  type: WMO
+  primary: true
+docnumber: '314'
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-314
+  webpage: https://library.wmo.int/idurl/4/69623

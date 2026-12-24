@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 160
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manual for the GAW Prec data quality objectives and standard operating
+    procedures
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41241
+docidentifier:
+- content: GAW Report No. 160
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1251
+  type: WMO
+docnumber: '160'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-160
+  webpage: https://library.wmo.int/idurl/4/41241

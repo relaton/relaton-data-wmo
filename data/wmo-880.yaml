@@ -1,0 +1,41 @@
+---
+id: WMO-No. 880
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cg-XII Twelfth World Meteorological Congress
+  type: main
+- language: en
+  script: Latn
+  content: Proceedings
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58306
+docidentifier:
+- content: WMO-No. 880
+  type: WMO
+  primary: true
+docnumber: '880'
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-880
+  webpage: https://library.wmo.int/idurl/4/58306

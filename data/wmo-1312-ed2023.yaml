@@ -1,0 +1,44 @@
+---
+id: WMO-No. 1312, 2023 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated Weather and Climate Services in Support of Net Zero Energy Transition
+  type: main
+- language: en
+  script: Latn
+  content: Best Practices from the WMO Commission for Weather, Climate, Water and
+    Related Environmental Services and Applications
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/66273
+docidentifier:
+- content: WMO-No. 1312, 2023 edition
+  type: WMO
+  primary: true
+docnumber: '1312'
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2023'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1312:ed2023
+  webpage: https://library.wmo.int/idurl/4/66273
