@@ -1,0 +1,9 @@
+{
+  "repository": "relaton/relaton-data-wmo",
+  "workflow": "Crawler",
+  "run_id": "51656545934",
+  "run_attempt": "1",
+  "source_revision": "712799917c38e1d9ac988213b03f5747d91099e2",
+  "crawler": "bundle exec ruby crawler.rb",
+  "crawled_at": "2026-12-24T19:54:11Z"
+}
