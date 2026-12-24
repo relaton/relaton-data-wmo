@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 961
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the fourth WMO/ICSU International Workshop on Tropical Cyclones
+    (IWTC-IV)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43343
+docidentifier:
+- content: WMO/TD-No. 961
+  type: WMO
+  primary: true
+docnumber: '961'
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-961
+  webpage: https://library.wmo.int/idurl/4/43343

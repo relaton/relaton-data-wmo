@@ -1,0 +1,37 @@
+---
+id: WMO-No. 635
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Casebook on operational assessement of areal evaporation
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/33650
+docidentifier:
+- content: WMO-No. 635
+  type: WMO
+  primary: true
+docnumber: '635'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-635
+  webpage: https://library.wmo.int/idurl/4/33650

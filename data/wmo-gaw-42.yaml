@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 42
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Scripps reference gas calibration system for carbon dioxide-in-air standards:
+    revisions of 1985'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40929
+docidentifier:
+- content: GAW Report No. 42
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 125
+  type: WMO
+docnumber: '42'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-42
+  webpage: https://library.wmo.int/idurl/4/40929

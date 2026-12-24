@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 198
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Data Quality Objectives (DQO) for Solar Ultraviolet Radiation Measurements
+    - Part I: Scanning Spectral and Broadband Instruments. Addendum to WMO/GAW Report
+    No. 146 - Quality Assurance in Monitoring Solar Ultraviolet Radiation, state of
+    the Art'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/47579
+docidentifier:
+- content: GAW Report No. 198
+  type: WMO
+  primary: true
+docnumber: '198'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-198
+  webpage: https://library.wmo.int/idurl/4/47579

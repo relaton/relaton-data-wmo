@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 232
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the WMO/GAW Expert Meeting on Nitrogen Oxides and International
+    Workshop on the Nitrogen Cycle
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55550
+docidentifier:
+- content: GAW Report No. 232
+  type: WMO
+  primary: true
+docnumber: '232'
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-232
+  webpage: https://library.wmo.int/idurl/4/55550

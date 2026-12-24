@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 1223
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Applications of Climate Forecasts for Agriculture
+  type: main
+- language: en
+  script: Latn
+  content: Proceedings of an Expert Group Meeting for Regional Association I (Africa)
+    held 9-13 December 2002 in Banjul, Gambia
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58823
+docidentifier:
+- content: WMO/TD-No. 1223
+  type: WMO
+  primary: true
+docnumber: '1223'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1223
+  webpage: https://library.wmo.int/idurl/4/58823

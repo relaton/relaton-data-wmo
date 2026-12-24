@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 287
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the first session of the CCl Working Group on Climate and Urban
+    Areas Aspects and some related papers
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37187
+docidentifier:
+- content: WMO/TD-No. 287
+  type: WMO
+  primary: true
+docnumber: '287'
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-287
+  webpage: https://library.wmo.int/idurl/4/37187

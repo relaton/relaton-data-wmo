@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1290
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: GCSS-ARM Workshop on the Representation of Cloud Systems in Large-Scale
+    Models
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/44414
+docidentifier:
+- content: WMO/TD-No. 1290
+  type: WMO
+  primary: true
+docnumber: '1290'
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1290
+  webpage: https://library.wmo.int/idurl/4/44414

@@ -1,0 +1,39 @@
+---
+id: WMO-No. 42
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'TN 10: The forecasting from weather data of potato blight and other plant
+    diseases and pests TN 11: The standardization of the measurement of evaporation
+    as a climatic factor'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58989
+docidentifier:
+- content: WMO-No. 42
+  type: WMO
+  primary: true
+docnumber: '42'
+date:
+- type: published
+  at: '1955'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-42
+  webpage: https://library.wmo.int/idurl/4/58989

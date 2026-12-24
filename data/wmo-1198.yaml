@@ -1,0 +1,37 @@
+---
+id: WMO-No. 1198
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Nowcasting Techniques
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55666
+docidentifier:
+- content: WMO-No. 1198
+  type: WMO
+  primary: true
+docnumber: '1198'
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1198
+  webpage: https://library.wmo.int/idurl/4/55666

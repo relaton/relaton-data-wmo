@@ -1,0 +1,38 @@
+---
+id: WMO-No. 566
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The effect of meteorological factors on crop yields and methods of forecasting
+    the yield
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31466
+docidentifier:
+- content: WMO-No. 566
+  type: WMO
+  primary: true
+docnumber: '566'
+date:
+- type: published
+  at: '1982'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-566
+  webpage: https://library.wmo.int/idurl/4/31466

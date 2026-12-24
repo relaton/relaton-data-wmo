@@ -1,0 +1,37 @@
+---
+id: WMO-No. 410
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: WMO - The achievement and the challenge
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54950
+docidentifier:
+- content: WMO-No. 410
+  type: WMO
+  primary: true
+docnumber: '410'
+date:
+- type: published
+  at: '1976'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-410
+  webpage: https://library.wmo.int/idurl/4/54950

@@ -1,0 +1,41 @@
+---
+id: WMO-No. 145
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cg-IV Fourth World Meteorological Congress
+  type: main
+- language: en
+  script: Latn
+  content: Proceedings
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/32474
+docidentifier:
+- content: WMO-No. 145
+  type: WMO
+  primary: true
+docnumber: '145'
+date:
+- type: published
+  at: '1964'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-145
+  webpage: https://library.wmo.int/idurl/4/32474

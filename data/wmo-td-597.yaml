@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 597
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Handbook for Dobson ozone data re-evaluation
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41543
+docidentifier:
+- content: WMO/TD-No. 597
+  type: WMO
+  primary: true
+docnumber: '597'
+date:
+- type: published
+  at: '1993'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-597
+  webpage: https://library.wmo.int/idurl/4/41543

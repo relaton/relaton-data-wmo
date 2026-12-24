@@ -1,0 +1,41 @@
+---
+id: WMO/TD-No. 1035
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coping with Drought in Sub-Saharan Africa
+  type: main
+- language: en
+  script: Latn
+  content: Better Use of Climate Information
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58847
+docidentifier:
+- content: WMO/TD-No. 1035
+  type: WMO
+  primary: true
+docnumber: '1035'
+date:
+- type: published
+  at: '2000'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1035
+  webpage: https://library.wmo.int/idurl/4/58847

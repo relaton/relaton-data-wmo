@@ -1,0 +1,38 @@
+---
+id: WMO-No. 1291
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Education and Training in a Period of Rapid Change: Highlights of the
+    Fourteenth WMO Symposium on Education and Training'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58184
+docidentifier:
+- content: WMO-No. 1291
+  type: WMO
+  primary: true
+docnumber: '1291'
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1291
+  webpage: https://library.wmo.int/idurl/4/58184

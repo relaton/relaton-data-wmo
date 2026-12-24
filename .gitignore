@@ -8,3 +8,4 @@ tmp/
 /pdfs/
 spec/examples.txt
 *.gem
+/coverage/

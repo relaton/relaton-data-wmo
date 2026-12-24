@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 94
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Workshop on Global Large-scale Precipitation Data Sets for
+    the World Climate Research Programme
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/39813
+docidentifier:
+- content: WMO/TD-No. 94
+  type: WMO
+  primary: true
+docnumber: '94'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-94
+  webpage: https://library.wmo.int/idurl/4/39813

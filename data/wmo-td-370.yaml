@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 370
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Global Energy and Water Cycle Experiment (GEWEX)
+  type: main
+- language: en
+  script: Latn
+  content: Report of the first session of the WCRP-GEWEX/IGBP-CP3 Joint Working Group
+    on Land-surface Experiments
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37181
+docidentifier:
+- content: WMO/TD-No. 370
+  type: WMO
+  primary: true
+docnumber: '370'
+date:
+- type: published
+  at: '1990'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-370
+  webpage: https://library.wmo.int/idurl/4/37181

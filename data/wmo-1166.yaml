@@ -1,0 +1,42 @@
+---
+id: WMO-No. 1166
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IBCS MC-3 Management Committee of the Intergovernmental Board on Climate
+    Services – Third session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54885
+docidentifier:
+- content: WMO-No. 1166
+  type: WMO
+  primary: true
+docnumber: '1166'
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1166
+  webpage: https://library.wmo.int/idurl/4/54885

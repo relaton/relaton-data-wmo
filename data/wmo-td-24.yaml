@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 24
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A preliminary cloudless standard atmosphere for radiation computation
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37152
+docidentifier:
+- content: WMO/TD-No. 24
+  type: WMO
+  primary: true
+docnumber: '24'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-24
+  webpage: https://library.wmo.int/idurl/4/37152

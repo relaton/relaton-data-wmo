@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 619
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the International Conference on Monsoon Variability and
+    Prediction (WMO/TD-No. 619), Volumes I and II
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/44733
+docidentifier:
+- content: WMO/TD-No. 619
+  type: WMO
+  primary: true
+docnumber: '619'
+date:
+- type: published
+  at: '1994'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-619
+  webpage: https://library.wmo.int/idurl/4/44733

@@ -1,0 +1,37 @@
+---
+id: WMO-No. 662
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Land management in arid and semi-arid areas
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31857
+docidentifier:
+- content: WMO-No. 662
+  type: WMO
+  primary: true
+docnumber: '662'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-662
+  webpage: https://library.wmo.int/idurl/4/31857

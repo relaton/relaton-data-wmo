@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 917
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Global water quality monitoring in perspective: current activities and
+    future directions'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37554
+docidentifier:
+- content: WMO/TD-No. 917
+  type: WMO
+  primary: true
+docnumber: '917'
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-917
+  webpage: https://library.wmo.int/idurl/4/37554

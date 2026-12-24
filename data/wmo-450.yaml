@@ -1,0 +1,46 @@
+---
+id: WMO-No. 450
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Papers presented at the WMO Symposium on the interpretation of broad-scale
+    NWP products for local forecasting purposes
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/30587
+docidentifier:
+- content: WMO-No. 450
+  type: WMO
+  primary: true
+- content: 978-92-63-10450-2
+  type: ISBN
+docnumber: '450'
+date:
+- type: published
+  at: '1976'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '270'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-450
+  webpage: https://library.wmo.int/idurl/4/30587

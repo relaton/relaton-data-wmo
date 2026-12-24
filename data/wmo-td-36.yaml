@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 36
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: User's guide to the data and summaries of the Historical Sea Surface Temperature
+    Data Project
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42215
+docidentifier:
+- content: WMO/TD-No. 36
+  type: WMO
+  primary: true
+docnumber: '36'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-36
+  webpage: https://library.wmo.int/idurl/4/42215

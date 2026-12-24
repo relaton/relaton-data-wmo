@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 204
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Operating Procedures (SOPs) for Air Sampling in Stainless Steel
+    Canisters for Non-Methane Hydrocarbons Analysis
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/48749
+docidentifier:
+- content: GAW Report No. 204
+  type: WMO
+  primary: true
+docnumber: '204'
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-204
+  webpage: https://library.wmo.int/idurl/4/48749

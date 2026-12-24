@@ -1,0 +1,41 @@
+---
+id: WMO-No. 760
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'WMO and UNCED - 1992: Protecting the atmosphere, oceans and water resources'
+  type: main
+- language: en
+  script: Latn
+  content: Sustainable use of natural resources
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55023
+docidentifier:
+- content: WMO-No. 760
+  type: WMO
+  primary: true
+docnumber: '760'
+date:
+- type: published
+  at: '1991'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-760
+  webpage: https://library.wmo.int/idurl/4/55023

@@ -1,0 +1,41 @@
+---
+id: WMO/TD-No. 464
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Project on estimation of areal evapotranspiration
+  type: main
+- language: en
+  script: Latn
+  content: "(final report of the Technical Meeting on estimation of areal evapotranspiration)"
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37510
+docidentifier:
+- content: WMO/TD-No. 464
+  type: WMO
+  primary: true
+docnumber: '464'
+date:
+- type: published
+  at: '1992'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-464
+  webpage: https://library.wmo.int/idurl/4/37510

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 910
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application and presentation layer specifications for the LRIT/LRPT/HRIT/HRPT
+    data format
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42878
+docidentifier:
+- content: WMO/TD-No. 910
+  type: WMO
+  primary: true
+docnumber: '910'
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-910
+  webpage: https://library.wmo.int/idurl/4/42878

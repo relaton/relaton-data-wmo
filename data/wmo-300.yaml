@@ -1,0 +1,54 @@
+---
+id: WMO-No. 300
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Proceedings of the Conference on meteorological education and training
+    in Developing countries in Africa
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28941
+- type: pdf
+  content: https://library.wmo.int/viewer/28941/download?file=wmo_300.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO-No. 300
+  type: WMO
+  primary: true
+docnumber: '300'
+date:
+- type: published
+  at: '1971'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+- role:
+  - type: author
+  organization:
+    name:
+    - content: United Nations Development Programme (UNDP) Conference on meteorological
+        education and training in Developing countries in Africa
+    abbreviation:
+      content: 7-16 December 1970
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '374'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-300
+  webpage: https://library.wmo.int/idurl/4/28941

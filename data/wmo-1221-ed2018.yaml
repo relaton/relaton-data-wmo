@@ -1,0 +1,39 @@
+---
+id: WMO-No. 1221, 2018 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines on Quality Management in Climate Services
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56255
+docidentifier:
+- content: WMO-No. 1221, 2018 edition
+  type: WMO
+  primary: true
+docnumber: '1221'
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1221:ed2018
+  webpage: https://library.wmo.int/idurl/4/56255

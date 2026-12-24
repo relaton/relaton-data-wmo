@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 422
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of a Meeting of Experts to Review Findings and Make Recommendations
+    on the Saudi Arabia Cloud Physics Experiment (SACPEX)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/45090
+docidentifier:
+- content: WMO/TD-No. 422
+  type: WMO
+  primary: true
+docnumber: '422'
+date:
+- type: published
+  at: '1991'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-422
+  webpage: https://library.wmo.int/idurl/4/45090

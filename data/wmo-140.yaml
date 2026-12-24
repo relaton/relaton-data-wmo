@@ -1,0 +1,41 @@
+---
+id: WMO-No. 140
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The influence of weather conditions on the occurence of apple scab
+  type: main
+- language: en
+  script: Latn
+  content: Report of a working group of the Commission for Agricultural Meteorology
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/59528
+docidentifier:
+- content: WMO-No. 140
+  type: WMO
+  primary: true
+docnumber: '140'
+date:
+- type: published
+  at: '1963'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-140
+  webpage: https://library.wmo.int/idurl/4/59528

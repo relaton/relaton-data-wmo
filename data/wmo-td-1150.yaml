@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 1150
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Long-range forecasting progress report for 2001
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42101
+docidentifier:
+- content: WMO/TD-No. 1150
+  type: WMO
+  primary: true
+docnumber: '1150'
+date:
+- type: published
+  at: '2002'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1150
+  webpage: https://library.wmo.int/idurl/4/42101

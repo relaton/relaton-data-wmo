@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1058
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Notes for the training of instructors in meteorology and operational hydrology
+    - Part I
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40991
+docidentifier:
+- content: WMO/TD-No. 1058
+  type: WMO
+  primary: true
+docnumber: '1058'
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1058
+  webpage: https://library.wmo.int/idurl/4/40991

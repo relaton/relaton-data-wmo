@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1171
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Climate Prediction for Small Island Nations
+  type: main
+- language: en
+  script: Latn
+  content: Managing risks, maximizing opportunities
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/53856
+docidentifier:
+- content: WMO-No. 1171
+  type: WMO
+  primary: true
+docnumber: '1171'
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1171
+  webpage: https://library.wmo.int/idurl/4/53856

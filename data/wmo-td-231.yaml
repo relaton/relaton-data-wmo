@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 231
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instruments development inquiry
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41627
+docidentifier:
+- content: WMO/TD-No. 231
+  type: WMO
+  primary: true
+docnumber: '231'
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: 4th edition
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-231
+  webpage: https://library.wmo.int/idurl/4/41627

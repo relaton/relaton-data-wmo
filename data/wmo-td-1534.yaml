@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 1534
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: How to Establish and Run a WMO Regional Climate Centre (RCC)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58471
+docidentifier:
+- content: WMO/TD-No. 1534
+  type: WMO
+  primary: true
+docnumber: '1534'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1534
+  webpage: https://library.wmo.int/idurl/4/58471

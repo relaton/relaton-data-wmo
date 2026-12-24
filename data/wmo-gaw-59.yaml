@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 59
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extended abstracts of papers presented at the Third International Conference
+    on Analysis and Evaluation of Atmospheric CO2 Data, past and present
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40958
+docidentifier:
+- content: GAW Report No. 59
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 340
+  type: WMO
+docnumber: '59'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-59
+  webpage: https://library.wmo.int/idurl/4/40958

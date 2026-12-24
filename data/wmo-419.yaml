@@ -1,0 +1,41 @@
+---
+id: WMO-No. 419
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Meteorological and hydrological data required in planning the development
+  type: main
+- language: en
+  script: Latn
+  content: "(planning and design level)"
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/33520
+docidentifier:
+- content: WMO-No. 419
+  type: WMO
+  primary: true
+docnumber: '419'
+date:
+- type: published
+  at: '1975'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-419
+  webpage: https://library.wmo.int/idurl/4/33520

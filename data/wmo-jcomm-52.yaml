@@ -1,0 +1,40 @@
+---
+id: JCOMM Technical Report No. 52
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eleventh International Workshop on Wave Hindcasting and Forecasting and
+    Second Coastal Hazard Symposium
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55110
+docidentifier:
+- content: JCOMM Technical Report No. 52
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1533
+  type: WMO
+docnumber: '52'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-52
+  webpage: https://library.wmo.int/idurl/4/55110

@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 91
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the second session of the CAS Working Group on Short- and Medium-range
+    Weather Prediction Research
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/42590
+docidentifier:
+- content: WMO/TD-No. 91
+  type: WMO
+  primary: true
+docnumber: '91'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-91
+  webpage: https://library.wmo.int/idurl/4/42590

@@ -1,0 +1,34 @@
+---
+id: WMO-No. 1311
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines on High-resolution Numerical Weather Prediction
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/66217
+docidentifier:
+- content: WMO-No. 1311
+  type: WMO
+  primary: true
+docnumber: '1311'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1311
+  webpage: https://library.wmo.int/idurl/4/66217

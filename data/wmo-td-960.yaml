@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 960
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'MARPOLSER 98 - Metocean Services for Marine Pollution Emergency Response
+    Operations: proceedings. Volume 2 - Review and Information Papers'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/45396
+docidentifier:
+- content: WMO/TD-No. 960
+  type: WMO
+  primary: true
+docnumber: '960'
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-960
+  webpage: https://library.wmo.int/idurl/4/45396

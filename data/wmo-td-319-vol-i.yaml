@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 319, Volume I
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Topic chairman and rapporteur reports of the second WMO International Workshop
+    on Tropical Cyclones (ITWC-II)
+  type: main
+- language: en
+  script: Latn
+  content: Volume I, Topics 1-4
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40290
+docidentifier:
+- content: WMO/TD-No. 319, Volume I
+  type: WMO
+  primary: true
+docnumber: '319'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-319:vol-i
+  webpage: https://library.wmo.int/idurl/4/40290

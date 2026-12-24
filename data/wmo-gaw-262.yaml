@@ -1,0 +1,39 @@
+---
+id: GAW Report No. 262
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Research Infrastructure Quality Assurance – System and Performance audit
+    of Surface Ozone, Carbon Monoxide, Methane, and Carbon Dioxide at the Global GAW
+    Station Sonnblick, Austria
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/57408
+docidentifier:
+- content: GAW Report No. 262
+  type: WMO
+  primary: true
+docnumber: '262'
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-262
+  webpage: https://library.wmo.int/idurl/4/57408

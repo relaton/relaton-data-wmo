@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 714
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Global Precipitation Climatology Project (GPCP) :summary report of the
+    third Algorithm Intercomparison Project (AIP-3)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/36997
+docidentifier:
+- content: WMO/TD-No. 714
+  type: WMO
+  primary: true
+docnumber: '714'
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-714
+  webpage: https://library.wmo.int/idurl/4/36997

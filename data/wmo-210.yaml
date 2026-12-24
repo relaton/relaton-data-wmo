@@ -1,0 +1,41 @@
+---
+id: WMO-No. 210
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An agroclimatology survey of a semiarid area in Africa, south of the Sahara
+  type: main
+- language: en
+  script: Latn
+  content: FAO/ UNESCO/ WMO interagency project on agroclimatology
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/59977
+docidentifier:
+- content: WMO-No. 210
+  type: WMO
+  primary: true
+docnumber: '210'
+date:
+- type: published
+  at: '1967'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-210
+  webpage: https://library.wmo.int/idurl/4/59977

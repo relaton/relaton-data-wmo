@@ -1,0 +1,41 @@
+---
+id: WMO-No. 345
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: One hundred years of international co-operation in meteorology (1873-1973)
+  type: main
+- language: en
+  script: Latn
+  content: A historical review
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54773
+docidentifier:
+- content: WMO-No. 345
+  type: WMO
+  primary: true
+docnumber: '345'
+date:
+- type: published
+  at: '1973'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-345
+  webpage: https://library.wmo.int/idurl/4/54773

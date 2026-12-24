@@ -1,0 +1,63 @@
+---
+id: WMO/TD-No. 932
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the meeting of the WMO Commission for Climatology (CCl) Task
+    Group on a future WMO Climate Database Management System (CDMS)
+  type: main
+- language: en
+  script: Latn
+  content: Follow up Workshop to the WMO CCl Task Group Meeting on a future CDMS
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28500
+docidentifier:
+- content: WMO/TD-No. 932
+  type: WMO
+  primary: true
+docnumber: '932'
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Czech Hydrometeorological Institute Meeting of the WMO Commission for
+        Climatology Task Group on a future WMO Climate Database Management System
+    abbreviation:
+      content: 10-13 November 1998
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Workshop to the WMO CCI Task Group Meeting on a future CDMS
+    abbreviation:
+      content: 30 March - 1 April 1999
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '10'
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-932
+  webpage: https://library.wmo.int/idurl/4/28500

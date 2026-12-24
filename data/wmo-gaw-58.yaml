@@ -1,0 +1,41 @@
+---
+id: GAW Report No. 58
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Provisional daily atmospheric carbon dioxide concentrations as measured
+    at BAPMoN sites for the year 1986 and 1987, including late submissions and flask
+    sample results
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40955
+docidentifier:
+- content: GAW Report No. 58
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 306
+  type: WMO
+docnumber: '58'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-58
+  webpage: https://library.wmo.int/idurl/4/40955

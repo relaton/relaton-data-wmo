@@ -1,0 +1,42 @@
+---
+id: WMO-No. 863
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mobilizing resources for technical cooperation
+  type: main
+- language: en
+  script: Latn
+  content: The WMO strategy for the development of national Meteorological and Hydrological
+    Services in support of sustainable development
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55209
+docidentifier:
+- content: WMO-No. 863
+  type: WMO
+  primary: true
+docnumber: '863'
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-863
+  webpage: https://library.wmo.int/idurl/4/55209

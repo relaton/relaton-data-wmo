@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 256
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Use and requirements for satellite imagery and data transmission for hydrological
+    purposes
+  type: main
+- language: en
+  script: Latn
+  content: "(results of a survey in member countries)"
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37654
+docidentifier:
+- content: WMO/TD-No. 256
+  type: WMO
+  primary: true
+docnumber: '256'
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-256
+  webpage: https://library.wmo.int/idurl/4/37654

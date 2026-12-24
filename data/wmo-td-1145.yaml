@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1145
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Steering Committee on World Climate Programme - Water, third meeting:
+    report'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40118
+docidentifier:
+- content: WMO/TD-No. 1145
+  type: WMO
+  primary: true
+docnumber: '1145'
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1145
+  webpage: https://library.wmo.int/idurl/4/40118

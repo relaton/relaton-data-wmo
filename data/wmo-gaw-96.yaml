@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 96
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Global atmospheric background monitoring for selected environmental parameters
+    WMO GAW data for 1993, Volume 1: atmospheric aerosol optical depth'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55119
+docidentifier:
+- content: GAW Report No. 96
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 631
+  type: WMO
+docnumber: '96'
+date:
+- type: published
+  at: '1993'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-96
+  webpage: https://library.wmo.int/idurl/4/55119

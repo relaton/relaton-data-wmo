@@ -1,0 +1,37 @@
+---
+id: WMO-No. 127
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Catalogue of ozone stations
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37365
+docidentifier:
+- content: WMO-No. 127
+  type: WMO
+  primary: true
+docnumber: '127'
+date:
+- type: published
+  at: '1962'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-127
+  webpage: https://library.wmo.int/idurl/4/37365

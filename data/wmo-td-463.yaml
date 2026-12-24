@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 463
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Studies and models for evaluating the impact of climate variability and
+    change on water resources within WMO Regional Association VI (Europe)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37507
+docidentifier:
+- content: WMO/TD-No. 463
+  type: WMO
+  primary: true
+docnumber: '463'
+date:
+- type: published
+  at: '1992'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-463
+  webpage: https://library.wmo.int/idurl/4/37507

@@ -1,0 +1,42 @@
+---
+id: WMO-No. 1265
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: RA IV-18 Regional Association IV (North America, Central America and the
+    Caribbean)
+  type: main
+- language: en
+  script: Latn
+  content: Abridged Final Report of the Eighteenth Session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/57465
+docidentifier:
+- content: WMO-No. 1265
+  type: WMO
+  primary: true
+docnumber: '1265'
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1265
+  webpage: https://library.wmo.int/idurl/4/57465

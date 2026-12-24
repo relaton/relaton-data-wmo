@@ -1,0 +1,43 @@
+---
+id: JCOMM Technical Report No. 53
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The WMO-IOC Network of Regional Marine Instrument Centres (RMICS)
+  type: main
+- language: en
+  script: Latn
+  content: Revision 1
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/54973
+docidentifier:
+- content: JCOMM Technical Report No. 53
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1564
+  type: WMO
+docnumber: '53'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-53
+  webpage: https://library.wmo.int/idurl/4/54973

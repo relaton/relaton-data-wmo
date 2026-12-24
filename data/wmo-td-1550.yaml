@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1550
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of the observed extreme conditions during the 2009/2010 boreal
+    winter
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/48709
+docidentifier:
+- content: WMO/TD-No. 1550
+  type: WMO
+  primary: true
+docnumber: '1550'
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1550
+  webpage: https://library.wmo.int/idurl/4/48709

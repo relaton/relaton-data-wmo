@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 1338
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Systematic Observation Requirements for Satellite-based Products for Climate:
+    Supplemental details to the satellite-based component of the Implementation Plan
+    for the Global Observing System for Climate in Support of the UNFCCC'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/48080
+docidentifier:
+- content: WMO/TD-No. 1338
+  type: WMO
+  primary: true
+docnumber: '1338'
+date:
+- type: published
+  at: '2006'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1338
+  webpage: https://library.wmo.int/idurl/4/48080

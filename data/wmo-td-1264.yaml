@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1264
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Regional Seminar on Cost Recovery and Administration in Regional Association
+    II (Asia)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/39666
+docidentifier:
+- content: WMO/TD-No. 1264
+  type: WMO
+  primary: true
+docnumber: '1264'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1264
+  webpage: https://library.wmo.int/idurl/4/39666

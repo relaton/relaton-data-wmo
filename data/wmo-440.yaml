@@ -1,0 +1,38 @@
+---
+id: WMO-No. 440
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determination of the atmospheric contribution of petroleum hydrocarbons
+    to the oceans
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/34988
+docidentifier:
+- content: WMO-No. 440
+  type: WMO
+  primary: true
+docnumber: '440'
+date:
+- type: published
+  at: '1976'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-440
+  webpage: https://library.wmo.int/idurl/4/34988

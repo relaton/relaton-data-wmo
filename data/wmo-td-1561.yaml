@@ -1,0 +1,45 @@
+---
+id: WMO/TD-No. 1561
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 7th International Workshop on Tropical Cyclones (IWTC-VII)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28994
+- type: pdf
+  content: https://library.wmo.int/viewer/28994/download?file=wmo-td_1561_en.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO/TD-No. 1561
+  type: WMO
+  primary: true
+docnumber: '1561'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '79'
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1561
+  webpage: https://library.wmo.int/idurl/4/28994

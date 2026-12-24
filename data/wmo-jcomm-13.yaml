@@ -1,0 +1,43 @@
+---
+id: JCOMM Technical Report No. 13
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advances in the applications of marine climatology
+  type: main
+- language: en
+  script: Latn
+  content: The dynamic part of WMO Guide to the Applications of Marine Meteorology
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41946
+docidentifier:
+- content: JCOMM Technical Report No. 13
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1081
+  type: WMO
+docnumber: '13'
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-13
+  webpage: https://library.wmo.int/idurl/4/41946

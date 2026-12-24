@@ -1,0 +1,42 @@
+---
+id: WMO-No. 685
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal health and production at extremes of weather
+  type: main
+- language: en
+  script: Latn
+  content: "(reports of the CAgM Working groups on Weather and animal disease and
+    weather and animal health)"
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31787
+docidentifier:
+- content: WMO-No. 685
+  type: WMO
+  primary: true
+docnumber: '685'
+date:
+- type: published
+  at: '1989'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-685
+  webpage: https://library.wmo.int/idurl/4/31787

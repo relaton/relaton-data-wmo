@@ -1,0 +1,48 @@
+---
+id: WMO-No. 249
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Artificial modification of clouds and precipitation
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28582
+- type: pdf
+  content: https://library.wmo.int/viewer/28582/download?file=wmo_249.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO-No. 249
+  type: WMO
+  primary: true
+docnumber: '249'
+date:
+- type: published
+  at: '1969'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+note:
+- content: Technical Note N°105 (Revised version of Technical Note N°13)
+  type: note
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '47'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-249
+  webpage: https://library.wmo.int/idurl/4/28582

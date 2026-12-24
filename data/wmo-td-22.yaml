@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 22
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Seminar on Progress in Diagnostic Studies of the Global Atmospheric
+    Circulation as a Result of the Global Weather Experiment
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41018
+docidentifier:
+- content: WMO/TD-No. 22
+  type: WMO
+  primary: true
+docnumber: '22'
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-22
+  webpage: https://library.wmo.int/idurl/4/41018

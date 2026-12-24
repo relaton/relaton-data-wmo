@@ -1,0 +1,37 @@
+---
+id: WMO-No. 709
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The World Weather Watch: 25th anniversary 1963-1988'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55095
+docidentifier:
+- content: WMO-No. 709
+  type: WMO
+  primary: true
+docnumber: '709'
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-709
+  webpage: https://library.wmo.int/idurl/4/55095

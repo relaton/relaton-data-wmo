@@ -1,0 +1,37 @@
+---
+id: WMO-No. 535
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'World Weather Watch - The plan and implementation programme: 1980-1983'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40045
+docidentifier:
+- content: WMO-No. 535
+  type: WMO
+  primary: true
+docnumber: '535'
+date:
+- type: published
+  at: '1979'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-535
+  webpage: https://library.wmo.int/idurl/4/40045

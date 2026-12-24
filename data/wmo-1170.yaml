@@ -1,0 +1,42 @@
+---
+id: WMO-No. 1170
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Climate Services for Supporting Climate Change Adaptation
+  type: main
+- language: en
+  script: Latn
+  content: Supplement to the Technical Guidelines for The National Adaptation Plan
+    Process
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55070
+docidentifier:
+- content: WMO-No. 1170
+  type: WMO
+  primary: true
+docnumber: '1170'
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1170
+  webpage: https://library.wmo.int/idurl/4/55070

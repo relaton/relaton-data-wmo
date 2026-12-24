@@ -1,0 +1,41 @@
+---
+id: WMO-No. 329
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ext. 72-RA VI Regional Association VI (Europe)
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report of the extraordinary session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/34839
+docidentifier:
+- content: WMO-No. 329
+  type: WMO
+  primary: true
+docnumber: '329'
+date:
+- type: published
+  at: '1972'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-329
+  webpage: https://library.wmo.int/idurl/4/34839

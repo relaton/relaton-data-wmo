@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 1451
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Getting your message across
+  type: main
+- language: en
+  script: Latn
+  content: Media Guide for WMO Information and Public Affairs Focal Points at National
+    Meteorological and Hydrological Services
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55232
+docidentifier:
+- content: WMO/TD-No. 1451
+  type: WMO
+  primary: true
+docnumber: '1451'
+date:
+- type: published
+  at: '2009'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1451
+  webpage: https://library.wmo.int/idurl/4/55232

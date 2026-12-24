@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 705
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The WMO Education and Training Programme, 1996-2005: fourth WMO long-term
+    plan, part 2, volume 6'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40979
+docidentifier:
+- content: WMO/TD-No. 705
+  type: WMO
+  primary: true
+docnumber: '705'
+date:
+- type: published
+  at: '1996'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-705
+  webpage: https://library.wmo.int/idurl/4/40979

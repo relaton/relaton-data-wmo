@@ -1,0 +1,38 @@
+---
+id: WMO-No. 117
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Climatological normals (CLINO) for climat and climat ship stations for
+    the period 1931-1960
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37368
+docidentifier:
+- content: WMO-No. 117
+  type: WMO
+  primary: true
+docnumber: '117'
+date:
+- type: published
+  at: '1971'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-117
+  webpage: https://library.wmo.int/idurl/4/37368

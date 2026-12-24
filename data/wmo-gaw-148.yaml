@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 148
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the eleventh WMO/IAEA Meeting of Experts on Carbon Dioxide Concentration
+    and Related Tracer Measurement Techniques
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41199
+docidentifier:
+- content: GAW Report No. 148
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1138
+  type: WMO
+docnumber: '148'
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-148
+  webpage: https://library.wmo.int/idurl/4/41199

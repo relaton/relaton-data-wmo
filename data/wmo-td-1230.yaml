@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1230
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: User requirements for satellite and other remote-sensing information in
+    the field of agricultural meteorology
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40765
+docidentifier:
+- content: WMO/TD-No. 1230
+  type: WMO
+  primary: true
+docnumber: '1230'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1230
+  webpage: https://library.wmo.int/idurl/4/40765

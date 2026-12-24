@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 440
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: History of the Commission for Agricultural Meteorology of the World Meteorological
+    Organization
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40461
+docidentifier:
+- content: WMO/TD-No. 440
+  type: WMO
+  primary: true
+docnumber: '440'
+date:
+- type: published
+  at: '1991'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-440
+  webpage: https://library.wmo.int/idurl/4/40461

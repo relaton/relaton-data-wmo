@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 181
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Joint Report of COST Action 728 and GURME - Overview of Tools and Methods
+    for Meteorological and Air Pollution Mesoscale Model Evaluation and User Training
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/47523
+docidentifier:
+- content: GAW Report No. 181
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1457
+  type: WMO
+docnumber: '181'
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-181
+  webpage: https://library.wmo.int/idurl/4/47523

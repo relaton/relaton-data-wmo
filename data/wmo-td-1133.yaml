@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 1133
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interim report of the sixteenth session of the Subsidiary Body for Scientific
+    and Technological Advice of the UNFCCC by the Global Climate Observing System
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41390
+docidentifier:
+- content: WMO/TD-No. 1133
+  type: WMO
+  primary: true
+docnumber: '1133'
+date:
+- type: published
+  at: '2002'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1133
+  webpage: https://library.wmo.int/idurl/4/41390

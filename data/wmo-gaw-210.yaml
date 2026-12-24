@@ -1,0 +1,39 @@
+---
+id: GAW Report No. 210
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Third Session of the CAS Joint Scientific Committee of the
+    Open Programme Area Group on Environmental Pollution and Atmospheric Chemistry
+    (JSC OPAG-EPAC)
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/49546
+docidentifier:
+- content: GAW Report No. 210
+  type: WMO
+  primary: true
+docnumber: '210'
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-210
+  webpage: https://library.wmo.int/idurl/4/49546

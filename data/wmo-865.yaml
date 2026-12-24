@@ -1,0 +1,43 @@
+---
+id: WMO-No. 865
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Bulletin Interviews - By Hessam Taba
+  type: main
+- language: en
+  script: Latn
+  content: Reprints of the 33 interviews with eminent personalities in the fields
+    of meteorology, hydrology, oceanography and climatology, which appeared in the
+    WMO Bulletin between January 1989 and January 1997
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/35948
+docidentifier:
+- content: WMO-No. 865
+  type: WMO
+  primary: true
+docnumber: '865'
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-865
+  webpage: https://library.wmo.int/idurl/4/35948

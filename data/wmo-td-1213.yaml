@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 1213
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Contribution from Members on Operational Applications in Agrometeorology
+    and from Discussants of the Papers Presented at the International Workshop: "Reducing
+    Vulnerability of Agriculture and Forestry to Climate Variability and Climate Change"'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40761
+docidentifier:
+- content: WMO/TD-No. 1213
+  type: WMO
+  primary: true
+docnumber: '1213'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1213
+  webpage: https://library.wmo.int/idurl/4/40761

@@ -1,0 +1,38 @@
+---
+id: WMO-No. 697
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The WMO Technical Co-operation Programme: 1988-1997 - Second WMO Long
+    term plan, part II, volume 7'
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/36010
+docidentifier:
+- content: WMO-No. 697
+  type: WMO
+  primary: true
+docnumber: '697'
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-697
+  webpage: https://library.wmo.int/idurl/4/36010

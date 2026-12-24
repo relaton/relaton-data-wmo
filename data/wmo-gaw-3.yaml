@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 3
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the Expert Meeting on the Assessment of the Meteorological Aspects
+    of the First Phase of EMEP
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/46044
+docidentifier:
+- content: GAW Report No. 3
+  type: WMO
+  primary: true
+docnumber: '3'
+date:
+- type: published
+  at: '1981'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-3
+  webpage: https://library.wmo.int/idurl/4/46044

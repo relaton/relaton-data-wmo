@@ -1,0 +1,39 @@
+---
+id: WMO-No. 1182, 2024 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines on Good Practices for Data Rescue
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/55395
+docidentifier:
+- content: WMO-No. 1182, 2024 edition
+  type: WMO
+  primary: true
+docnumber: '1182'
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2024'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1182:ed2024
+  webpage: https://library.wmo.int/idurl/4/55395

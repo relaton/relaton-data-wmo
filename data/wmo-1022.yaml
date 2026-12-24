@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: XIV-RA I Regional Association I (Africa) – Fourteenth session
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report with resolutions
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/34088
+docidentifier:
+- content: WMO-No. 1022
+  type: WMO
+  primary: true
+docnumber: '1022'
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1022
+  webpage: https://library.wmo.int/idurl/4/34088

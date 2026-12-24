@@ -1,0 +1,44 @@
+---
+id: WMO-No. 1234, Volume I, 2019 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance on Integrated Urban Hydrometeorological, Climate and Environmental
+    Services
+  type: main
+- language: en
+  script: Latn
+  content: 'Volume I: Concept and Methodology'
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56760
+docidentifier:
+- content: WMO-No. 1234, Volume I, 2019 edition
+  type: WMO
+  primary: true
+docnumber: '1234'
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1234:vol-i:ed2019
+  webpage: https://library.wmo.int/idurl/4/56760

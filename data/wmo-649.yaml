@@ -1,0 +1,41 @@
+---
+id: WMO-No. 649
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: El Niño phenomenon and fluctuations of climate
+  type: main
+- language: en
+  script: Latn
+  content: Lectures presented at the thirty-sixth session of the WMO Executive Council
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/31644
+docidentifier:
+- content: WMO-No. 649
+  type: WMO
+  primary: true
+docnumber: '649'
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-649
+  webpage: https://library.wmo.int/idurl/4/31644

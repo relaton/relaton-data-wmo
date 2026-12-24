@@ -1,0 +1,38 @@
+---
+id: GAW Report No. 15
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Provisional Daily Atmospheric Carbon Dioxide Concentrations as Measured
+    at BAPMoN Sites for the Year 1981
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/46140
+docidentifier:
+- content: GAW Report No. 15
+  type: WMO
+  primary: true
+docnumber: '15'
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-15
+  webpage: https://library.wmo.int/idurl/4/46140

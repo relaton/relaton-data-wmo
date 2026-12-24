@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 55
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Summary report on the status of the WMO Background Air Pollution Monitoring
+    Network as at 31 December 1987
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/37068
+docidentifier:
+- content: GAW Report No. 55
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 284
+  type: WMO
+docnumber: '55'
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-55
+  webpage: https://library.wmo.int/idurl/4/37068

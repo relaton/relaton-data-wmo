@@ -1,0 +1,40 @@
+---
+id: GAW Report No. 88
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report of the seventh WMO Meeting of Experts on Carbon Dioxide Concentration
+    and Isotopic Measurement Techniques
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41275
+docidentifier:
+- content: GAW Report No. 88
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 669
+  type: WMO
+docnumber: '88'
+date:
+- type: published
+  at: '1994'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-88
+  webpage: https://library.wmo.int/idurl/4/41275

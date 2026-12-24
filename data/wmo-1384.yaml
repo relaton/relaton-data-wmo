@@ -1,0 +1,41 @@
+---
+id: WMO-No. 1384
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EC-Ext(2025) Executive Council
+  type: main
+- language: en
+  script: Latn
+  content: Abridged Final Report of the Extraordinary Session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69687
+docidentifier:
+- content: WMO-No. 1384
+  type: WMO
+  primary: true
+docnumber: '1384'
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1384
+  webpage: https://library.wmo.int/idurl/4/69687

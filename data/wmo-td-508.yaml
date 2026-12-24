@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 508
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Part I – Operational remote sensing systems in agriculture Part II – Satellite
+    applications to agrometeorology - technological developments for the period 1985-1989
+    Part III – The use of satellite information in agricultural meteorology
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40527
+docidentifier:
+- content: WMO/TD-No. 508
+  type: WMO
+  primary: true
+docnumber: '508'
+date:
+- type: published
+  at: '1992'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-508
+  webpage: https://library.wmo.int/idurl/4/40527

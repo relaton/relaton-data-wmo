@@ -1,0 +1,39 @@
+---
+id: GAW Report No. 167
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The German contribution to WMO GAW programme
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/52187
+docidentifier:
+- content: GAW Report No. 167
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1336
+  type: WMO
+docnumber: '167'
+date:
+- type: published
+  at: '2006'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-167
+  webpage: https://library.wmo.int/idurl/4/52187

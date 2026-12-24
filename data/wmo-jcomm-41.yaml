@@ -1,0 +1,43 @@
+---
+id: JCOMM Technical Report No. 41
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ship Observations Team, Annual report for 2007
+  type: main
+- language: en
+  script: Latn
+  content: The 2007 annual report of SOT
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/56745
+docidentifier:
+- content: JCOMM Technical Report No. 41
+  type: WMO
+  primary: true
+- content: WMO/TD-No. 1431
+  type: WMO
+docnumber: '41'
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:jcomm-tr-41
+  webpage: https://library.wmo.int/idurl/4/56745

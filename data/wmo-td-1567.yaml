@@ -1,0 +1,42 @@
+---
+id: WMO/TD-No. 1567
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Status of the availability and use of satellite data and products by WMO
+    members
+  type: main
+- language: en
+  script: Latn
+  content: For the period 2008-2009
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58480
+docidentifier:
+- content: WMO/TD-No. 1567
+  type: WMO
+  primary: true
+docnumber: '1567'
+date:
+- type: published
+  at: '2011'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1567
+  webpage: https://library.wmo.int/idurl/4/58480

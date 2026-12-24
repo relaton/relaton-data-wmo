@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 1197
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: WMO Catalogue of Radiosondes and Upper-Air Wind Systems in use by Members
+    in 2002; and Compatibility of Radiosonde Geopotential Measurements for the period
+    1998 to 2001
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/50427
+docidentifier:
+- content: WMO/TD-No. 1197
+  type: WMO
+  primary: true
+docnumber: '1197'
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1197
+  webpage: https://library.wmo.int/idurl/4/50427

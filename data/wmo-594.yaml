@@ -1,0 +1,41 @@
+---
+id: WMO-No. 594
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: VIII-RA III Regional Association III (South America)
+  type: main
+- language: en
+  script: Latn
+  content: Abridged final report of the eighth session
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/34321
+docidentifier:
+- content: WMO-No. 594
+  type: WMO
+  primary: true
+docnumber: '594'
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-594
+  webpage: https://library.wmo.int/idurl/4/34321

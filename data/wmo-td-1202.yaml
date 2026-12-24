@@ -1,0 +1,39 @@
+---
+id: WMO/TD-No. 1202
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Experts for Collection of Case Studies of Economically Beneficial Agrometeorological
+    Applications and Services and Other Success Stories in Agrometeorology for Policy
+    Matters
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40758
+docidentifier:
+- content: WMO/TD-No. 1202
+  type: WMO
+  primary: true
+docnumber: '1202'
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-1202
+  webpage: https://library.wmo.int/idurl/4/40758

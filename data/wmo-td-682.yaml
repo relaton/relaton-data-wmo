@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 682
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Report from the Meeting of Experts on Climate, Tourism and Human Health
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/43496
+docidentifier:
+- content: WMO/TD-No. 682
+  type: WMO
+  primary: true
+docnumber: '682'
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-682
+  webpage: https://library.wmo.int/idurl/4/43496

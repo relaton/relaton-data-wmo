@@ -1,0 +1,42 @@
+---
+id: GAW Report No. 319
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated Global Greenhouse Gas Information System Good Practice Guidance
+    for Estimating National-scale Greenhouse Gas Emissions using Atmospheric Observations
+  type: main
+- language: en
+  script: Latn
+  content: 2025 edition
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69714
+docidentifier:
+- content: GAW Report No. 319
+  type: WMO
+  primary: true
+docnumber: '319'
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-319
+  webpage: https://library.wmo.int/idurl/4/69714

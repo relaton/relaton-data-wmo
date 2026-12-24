@@ -1,0 +1,37 @@
+---
+id: GAW Report No. 211
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rationalizing nomenclature for UV doses and effects on humans
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/51252
+docidentifier:
+- content: GAW Report No. 211
+  type: WMO
+  primary: true
+docnumber: '211'
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: report
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:gaw-211
+  webpage: https://library.wmo.int/idurl/4/51252

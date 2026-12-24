@@ -1,0 +1,43 @@
+---
+id: WMO-No. 1257, Volume VI, 2024 edition
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide to Operational Weather Radar Best Practices
+  type: main
+- language: en
+  script: Latn
+  content: 'Volume VI: Weather Radar Data Processing'
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/69563
+docidentifier:
+- content: WMO-No. 1257, Volume VI, 2024 edition
+  type: WMO
+  primary: true
+docnumber: '1257'
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+edition:
+  content: '2024'
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-1257:vol-vi:ed2024
+  webpage: https://library.wmo.int/idurl/4/69563

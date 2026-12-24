@@ -1,0 +1,56 @@
+---
+id: WMO-No. 486
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Effects of Human activities on global climate
+  type: main
+- language: en
+  script: Latn
+  content: A summary, with consideration of the implications of a possibly warmer
+    Earth
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/28199
+- type: pdf
+  content: https://library.wmo.int/viewer/28199/download?file=wmo_486.pdf&type=pdf&navigator=1
+docidentifier:
+- content: WMO-No. 486
+  type: WMO
+  primary: true
+docnumber: '486'
+date:
+- type: published
+  at: '1976'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+note:
+- content: Prepared in response to the request addressed to the president of CAS in
+    Resolution 12(EC-XXYIII) and presented to the third session of the Executive Committee
+    Panel of Experts on climatic Change. Summaries available in English, French, Russian
+    and Spanish.
+  type: note
+language:
+- en
+script:
+- Latn
+place:
+- city: Geneva
+size:
+  value:
+  - type: pages
+    content: '68'
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-486
+  webpage: https://library.wmo.int/idurl/4/28199

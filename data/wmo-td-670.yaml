@@ -1,0 +1,38 @@
+---
+id: WMO/TD-No. 670
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Papers presented at the International Workshop on Experiences with Automatic
+    Weather Stations on Operational Use Within National Weather Services
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/41804
+docidentifier:
+- content: WMO/TD-No. 670
+  type: WMO
+  primary: true
+docnumber: '670'
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-670
+  webpage: https://library.wmo.int/idurl/4/41804

@@ -1,0 +1,41 @@
+---
+id: WMO-No. 292
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cg-VI Sixth World Meteorological Congress
+  type: main
+- language: en
+  script: Latn
+  content: Abridged Report with Resolutions
+  type: subtitle
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/58582
+docidentifier:
+- content: WMO-No. 292
+  type: WMO
+  primary: true
+docnumber: '292'
+date:
+- type: published
+  at: '1971'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-regulations
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-292
+  webpage: https://library.wmo.int/idurl/4/58582

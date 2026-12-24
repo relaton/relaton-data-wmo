@@ -1,0 +1,37 @@
+---
+id: WMO/TD-No. 726
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Practical applications of micro-climatic knowledge and information to agriculture
+  type: main
+source:
+- type: website
+  content: https://library.wmo.int/idurl/4/40585
+docidentifier:
+- content: WMO/TD-No. 726
+  type: WMO
+  primary: true
+docnumber: '726'
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: World Meteorological Organization
+    abbreviation:
+      content: WMO
+language:
+- en
+script:
+- Latn
+ext:
+  doctype: technical-document
+  flavor: wmo
+  urn: urn:mrn:wmo:pub:wmo-td-726
+  webpage: https://library.wmo.int/idurl/4/40585
