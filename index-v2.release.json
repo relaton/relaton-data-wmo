@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "c0f9fc86209c2121012f0000ca4ab65e920e1df56f0f48bd7085bd4fbdb21670",
-  "bytes": 18326,
+  "sha256": "970b40b263e50c61127d4c7fa2460549d65dd6a2bf01e8d6266f44e5b0312563",
+  "bytes": 18386,
   "count": 3266,
-  "generated": "2026-12-24T19:54:12Z",
-  "source_revision": "712799917c38e1d9ac988213b03f5747d91099e2",
-  "run_id": "51656545934",
+  "generated": "2026-12-25T19:42:40Z",
+  "source_revision": "c351a3981326d194c39e77b220a447c4e094c77e",
+  "run_id": "51838051299",
   "repository": "relaton/relaton-data-wmo"
 }

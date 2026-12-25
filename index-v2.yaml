@@ -704,12 +704,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '1062'
-  :file: data/wmo-1062.yaml
+    series: TD
+  :file: data/wmo-jcomm-10.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '1062'
-    series: TD
-  :file: data/wmo-jcomm-10.yaml
+  :file: data/wmo-1062.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '1063'
@@ -1094,6 +1094,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '11'
+    series: JCOMM
+  :file: data/wmo-jcomm-11.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '11'
   :file: data/wmo-11.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -1105,11 +1110,6 @@
     number: '11'
     series: TD
   :file: data/wmo-gaw-24.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '11'
-    series: JCOMM
-  :file: data/wmo-jcomm-11.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '110'
@@ -2128,6 +2128,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '12'
+    series: JCOMM
+  :file: data/wmo-jcomm-12.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '12'
   :file: data/wmo-12.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -2139,11 +2144,6 @@
     number: '12'
     series: TD
   :file: data/wmo-gaw-23.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '12'
-    series: JCOMM
-  :file: data/wmo-jcomm-12.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '120'
@@ -2667,12 +2667,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '125'
-  :file: data/wmo-125.yaml
+    series: GAW
+  :file: data/wmo-gaw-125.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '125'
-    series: GAW
-  :file: data/wmo-gaw-125.yaml
+  :file: data/wmo-125.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '125'
@@ -3223,6 +3223,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '13'
+    series: JCOMM
+  :file: data/wmo-jcomm-13.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '13'
   :file: data/wmo-13.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -3234,11 +3239,6 @@
     number: '13'
     series: TD
   :file: data/wmo-gaw-25.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '13'
-    series: JCOMM
-  :file: data/wmo-jcomm-13.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '130'
@@ -3686,12 +3686,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '135'
-  :file: data/wmo-135.yaml
+    series: GAW
+  :file: data/wmo-gaw-135.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '135'
-    series: GAW
-  :file: data/wmo-gaw-135.yaml
+  :file: data/wmo-135.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '135'
@@ -3781,6 +3781,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '136'
+    series: GAW
+    volume: II
+  :file: data/wmo-gaw-136-vol-ii.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '136'
   :file: data/wmo-136.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -3788,12 +3794,6 @@
     series: GAW
     volume: I
   :file: data/wmo-gaw-136-vol-i.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '136'
-    series: GAW
-    volume: II
-  :file: data/wmo-gaw-136-vol-ii.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '136'
@@ -3869,12 +3869,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '137'
-  :file: data/wmo-137.yaml
+    series: GAW
+  :file: data/wmo-gaw-137.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '137'
-    series: GAW
-  :file: data/wmo-gaw-137.yaml
+  :file: data/wmo-137.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '137'
@@ -3961,12 +3961,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '138'
-  :file: data/wmo-138.yaml
+    series: GAW
+  :file: data/wmo-gaw-138.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '138'
-    series: GAW
-  :file: data/wmo-gaw-138.yaml
+  :file: data/wmo-138.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '138'
@@ -4053,12 +4053,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '139'
-  :file: data/wmo-139.yaml
+    series: GAW
+  :file: data/wmo-gaw-139.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '139'
-    series: GAW
-  :file: data/wmo-gaw-139.yaml
+  :file: data/wmo-139.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '139'
@@ -4142,6 +4142,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '14'
+    series: JCOMM
+  :file: data/wmo-jcomm-14.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '14'
   :file: data/wmo-14.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -4150,18 +4155,13 @@
   :file: data/wmo-gaw-14.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '14'
-    series: JCOMM
-  :file: data/wmo-jcomm-14.yaml
+    number: '140'
+    series: GAW
+  :file: data/wmo-gaw-140.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '140'
   :file: data/wmo-140.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '140'
-    series: GAW
-  :file: data/wmo-gaw-140.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '140'
@@ -4244,12 +4244,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '141'
-  :file: data/wmo-141.yaml
+    series: GAW
+  :file: data/wmo-gaw-141.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '141'
-    series: GAW
-  :file: data/wmo-gaw-141.yaml
+  :file: data/wmo-141.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '141'
@@ -4297,12 +4297,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '142'
-  :file: data/wmo-142.yaml
+    series: GAW
+  :file: data/wmo-gaw-142.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '142'
-    series: GAW
-  :file: data/wmo-gaw-142.yaml
+  :file: data/wmo-142.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '1420'
@@ -4351,12 +4351,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '143'
-  :file: data/wmo-143.yaml
+    series: GAW
+  :file: data/wmo-gaw-143.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '143'
-    series: GAW
-  :file: data/wmo-gaw-143.yaml
+  :file: data/wmo-143.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '143'
@@ -4405,12 +4405,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '144'
-  :file: data/wmo-144.yaml
+    series: GAW
+  :file: data/wmo-gaw-144.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '144'
-    series: GAW
-  :file: data/wmo-gaw-144.yaml
+  :file: data/wmo-144.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '144'
@@ -4454,12 +4454,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '145'
-  :file: data/wmo-145.yaml
+    series: GAW
+  :file: data/wmo-gaw-145.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '145'
-    series: GAW
-  :file: data/wmo-gaw-145.yaml
+  :file: data/wmo-145.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '145'
@@ -4508,12 +4508,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '146'
-  :file: data/wmo-146.yaml
+    series: GAW
+  :file: data/wmo-gaw-146.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '146'
-    series: GAW
-  :file: data/wmo-gaw-146.yaml
+  :file: data/wmo-146.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '146'
@@ -4562,12 +4562,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '147'
-  :file: data/wmo-147.yaml
+    series: GAW
+  :file: data/wmo-gaw-147.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '147'
-    series: GAW
-  :file: data/wmo-gaw-147.yaml
+  :file: data/wmo-147.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '147'
@@ -4611,12 +4611,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '148'
-  :file: data/wmo-148.yaml
+    series: GAW
+  :file: data/wmo-gaw-148.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '148'
-    series: GAW
-  :file: data/wmo-gaw-148.yaml
+  :file: data/wmo-148.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '148'
@@ -4670,12 +4670,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '149'
-  :file: data/wmo-149.yaml
+    series: GAW
+  :file: data/wmo-gaw-149.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '149'
-    series: GAW
-  :file: data/wmo-gaw-149.yaml
+  :file: data/wmo-149.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '149'
@@ -4724,6 +4724,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '15'
+    series: JCOMM
+  :file: data/wmo-jcomm-15.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '15'
     edition: '2025'
   :file: data/wmo-15-ed2025.yaml
 - :id:
@@ -4734,22 +4739,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '15'
-    series: JCOMM
-  :file: data/wmo-jcomm-15.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '15'
     series: TD
   :file: data/wmo-td-15.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '150'
-  :file: data/wmo-150.yaml
+    series: GAW
+  :file: data/wmo-gaw-150.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '150'
-    series: GAW
-  :file: data/wmo-gaw-150.yaml
+  :file: data/wmo-150.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '150'
@@ -4803,12 +4803,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '151'
-  :file: data/wmo-151.yaml
+    series: GAW
+  :file: data/wmo-gaw-151.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '151'
-    series: GAW
-  :file: data/wmo-gaw-151.yaml
+  :file: data/wmo-151.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '151'
@@ -4862,12 +4862,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '152'
-  :file: data/wmo-152.yaml
+    series: GAW
+  :file: data/wmo-gaw-152.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '152'
-    series: GAW
-  :file: data/wmo-gaw-152.yaml
+  :file: data/wmo-152.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '152'
@@ -4906,12 +4906,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '153'
-  :file: data/wmo-153.yaml
+    series: GAW
+  :file: data/wmo-gaw-153.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '153'
-    series: GAW
-  :file: data/wmo-gaw-153.yaml
+  :file: data/wmo-153.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '153'
@@ -4960,12 +4960,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '154'
-  :file: data/wmo-154.yaml
+    series: GAW
+  :file: data/wmo-gaw-154.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '154'
-    series: GAW
-  :file: data/wmo-gaw-154.yaml
+  :file: data/wmo-154.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '154'
@@ -5024,12 +5024,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '155'
-  :file: data/wmo-155.yaml
+    series: GAW
+  :file: data/wmo-gaw-155.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '155'
-    series: GAW
-  :file: data/wmo-gaw-155.yaml
+  :file: data/wmo-155.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '155'
@@ -5083,12 +5083,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '156'
-  :file: data/wmo-156.yaml
+    series: GAW
+  :file: data/wmo-gaw-156.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '156'
-    series: GAW
-  :file: data/wmo-gaw-156.yaml
+  :file: data/wmo-156.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '156'
@@ -5142,6 +5142,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '157'
+    series: GAW
+  :file: data/wmo-gaw-157.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '157'
     volume: I
   :file: data/wmo-157-vol-i.yaml
 - :id:
@@ -5149,11 +5154,6 @@
     number: '157'
     volume: II
   :file: data/wmo-157-vol-ii.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '157'
-    series: GAW
-  :file: data/wmo-gaw-157.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '157'
@@ -5197,12 +5197,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '158'
-  :file: data/wmo-158.yaml
+    series: GAW
+  :file: data/wmo-gaw-158.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '158'
-    series: GAW
-  :file: data/wmo-gaw-158.yaml
+  :file: data/wmo-158.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '158'
@@ -5216,17 +5216,22 @@
 - :id:
     _type: pubid:wmo:publication
     number: '159'
-  :file: data/wmo-159.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '159'
     series: GAW
   :file: data/wmo-gaw-159.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '159'
+  :file: data/wmo-159.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '159'
     series: TD
   :file: data/wmo-td-159.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '16'
+    series: JCOMM
+  :file: data/wmo-jcomm-16.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '16'
@@ -5239,17 +5244,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '16'
-    series: JCOMM
-  :file: data/wmo-jcomm-16.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '16'
     series: TD
   :file: data/wmo-td-16.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '160'
-  :file: data/wmo-160.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '160'
@@ -5258,12 +5254,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '160'
-    series: TD
-  :file: data/wmo-td-160.yaml
+  :file: data/wmo-160.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '161'
-  :file: data/wmo-161.yaml
+    number: '160'
+    series: TD
+  :file: data/wmo-td-160.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '161'
@@ -5272,12 +5268,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '161'
-    series: TD
-  :file: data/wmo-td-161.yaml
+  :file: data/wmo-161.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '162'
-  :file: data/wmo-162.yaml
+    number: '161'
+    series: TD
+  :file: data/wmo-td-161.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '162'
@@ -5286,12 +5282,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '162'
-    series: TD
-  :file: data/wmo-td-162.yaml
+  :file: data/wmo-162.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '163'
-  :file: data/wmo-163.yaml
+    number: '162'
+    series: TD
+  :file: data/wmo-td-162.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '163'
@@ -5300,12 +5296,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '163'
-    series: TD
-  :file: data/wmo-td-163.yaml
+  :file: data/wmo-163.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '164'
-  :file: data/wmo-164.yaml
+    number: '163'
+    series: TD
+  :file: data/wmo-td-163.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '164'
@@ -5314,12 +5310,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '164'
-    series: TD
-  :file: data/wmo-td-164.yaml
+  :file: data/wmo-164.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '165'
-  :file: data/wmo-165.yaml
+    number: '164'
+    series: TD
+  :file: data/wmo-td-164.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '165'
@@ -5328,12 +5324,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '165'
-    series: TD
-  :file: data/wmo-td-165.yaml
+  :file: data/wmo-165.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '166'
-  :file: data/wmo-166.yaml
+    number: '165'
+    series: TD
+  :file: data/wmo-td-165.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '166'
@@ -5342,12 +5338,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '166'
-    series: TD
-  :file: data/wmo-td-166.yaml
+  :file: data/wmo-166.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '167'
-  :file: data/wmo-167.yaml
+    number: '166'
+    series: TD
+  :file: data/wmo-td-166.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '167'
@@ -5356,8 +5352,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '167'
+  :file: data/wmo-167.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '167'
     series: TD
   :file: data/wmo-td-167.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '168'
+    series: GAW
+  :file: data/wmo-gaw-168.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '168'
@@ -5371,17 +5376,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '168'
-    series: GAW
-  :file: data/wmo-gaw-168.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '168'
     series: TD
   :file: data/wmo-td-168.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '169'
-  :file: data/wmo-169.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '169'
@@ -5390,18 +5386,22 @@
 - :id:
     _type: pubid:wmo:publication
     number: '169'
+  :file: data/wmo-169.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '169'
     series: TD
   :file: data/wmo-td-169.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '17'
-    series: GAW
-  :file: data/wmo-gaw-17.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-17.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '17'
-    series: JCOMM
-  :file: data/wmo-jcomm-17.yaml
+    series: GAW
+  :file: data/wmo-gaw-17.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '17'
@@ -5419,12 +5419,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '171'
-  :file: data/wmo-171.yaml
+    series: GAW
+  :file: data/wmo-gaw-171.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '171'
-    series: GAW
-  :file: data/wmo-gaw-171.yaml
+  :file: data/wmo-171.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '171'
@@ -5433,12 +5433,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '172'
-  :file: data/wmo-172.yaml
+    series: GAW
+  :file: data/wmo-gaw-172.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '172'
-    series: GAW
-  :file: data/wmo-gaw-172.yaml
+  :file: data/wmo-172.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '172'
@@ -5447,12 +5447,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '173'
-  :file: data/wmo-173.yaml
+    series: GAW
+  :file: data/wmo-gaw-173.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '173'
-    series: GAW
-  :file: data/wmo-gaw-173.yaml
+  :file: data/wmo-173.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '173'
@@ -5461,12 +5461,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '174'
-  :file: data/wmo-174.yaml
+    series: GAW
+  :file: data/wmo-gaw-174.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '174'
-    series: GAW
-  :file: data/wmo-gaw-174.yaml
+  :file: data/wmo-174.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '174'
@@ -5475,12 +5475,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '175'
-  :file: data/wmo-175.yaml
+    series: GAW
+  :file: data/wmo-gaw-175.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '175'
-    series: GAW
-  :file: data/wmo-gaw-175.yaml
+  :file: data/wmo-175.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '175'
@@ -5489,12 +5489,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '176'
-  :file: data/wmo-176.yaml
+    series: GAW
+  :file: data/wmo-gaw-176.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '176'
-    series: GAW
-  :file: data/wmo-gaw-176.yaml
+  :file: data/wmo-176.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '176'
@@ -5503,16 +5503,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '177'
-  :file: data/wmo-177.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '177'
     series: GAW
   :file: data/wmo-gaw-177.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '178'
-  :file: data/wmo-178.yaml
+    number: '177'
+  :file: data/wmo-177.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '178'
@@ -5521,12 +5517,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '178'
-    series: TD
-  :file: data/wmo-gaw-47.yaml
+  :file: data/wmo-178.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '179'
-  :file: data/wmo-179.yaml
+    number: '178'
+    series: TD
+  :file: data/wmo-gaw-47.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '179'
@@ -5535,8 +5531,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '179'
+  :file: data/wmo-179.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '179'
     series: TD
   :file: data/wmo-td-179.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '18'
+    series: JCOMM
+  :file: data/wmo-jcomm-18.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '18'
@@ -5549,17 +5554,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '18'
-    series: JCOMM
-  :file: data/wmo-jcomm-18.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '18'
     series: TD
   :file: data/wmo-td-18.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '180'
-  :file: data/wmo-180.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '180'
@@ -5568,12 +5564,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '180'
-    series: TD
-  :file: data/wmo-td-180.yaml
+  :file: data/wmo-180.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '181'
-  :file: data/wmo-181.yaml
+    number: '180'
+    series: TD
+  :file: data/wmo-td-180.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '181'
@@ -5582,12 +5578,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '181'
-    series: TD
-  :file: data/wmo-td-181.yaml
+  :file: data/wmo-181.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '182'
-  :file: data/wmo-182.yaml
+    number: '181'
+    series: TD
+  :file: data/wmo-td-181.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '182'
@@ -5596,12 +5592,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '182'
-    series: TD
-  :file: data/wmo-td-182.yaml
+  :file: data/wmo-182.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '183'
-  :file: data/wmo-183.yaml
+    number: '182'
+    series: TD
+  :file: data/wmo-td-182.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '183'
@@ -5610,17 +5606,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '183'
+  :file: data/wmo-183.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '183'
     series: TD
   :file: data/wmo-td-183.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '184'
-  :file: data/wmo-184.yaml
+    series: GAW
+  :file: data/wmo-gaw-184.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '184'
-    series: GAW
-  :file: data/wmo-gaw-184.yaml
+  :file: data/wmo-184.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '184'
@@ -5643,12 +5643,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '186'
-  :file: data/wmo-186.yaml
+    series: GAW
+  :file: data/wmo-gaw-186.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '186'
-    series: GAW
-  :file: data/wmo-gaw-186.yaml
+  :file: data/wmo-186.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '186'
@@ -5657,12 +5657,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '187'
-  :file: data/wmo-187.yaml
+    series: GAW
+  :file: data/wmo-gaw-187.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '187'
-    series: GAW
-  :file: data/wmo-gaw-187.yaml
+  :file: data/wmo-187.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '187'
@@ -5671,16 +5671,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '188'
-  :file: data/wmo-188.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '188'
     series: GAW
   :file: data/wmo-gaw-188.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '189'
-  :file: data/wmo-189.yaml
+    number: '188'
+  :file: data/wmo-188.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '189'
@@ -5689,8 +5685,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '189'
+  :file: data/wmo-189.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '189'
     series: TD
   :file: data/wmo-td-189.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '19'
+    series: JCOMM
+  :file: data/wmo-jcomm-19.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '19'
@@ -5700,11 +5705,6 @@
     number: '19'
     series: GAW
   :file: data/wmo-gaw-19.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '19'
-    series: JCOMM
-  :file: data/wmo-jcomm-19.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '19'
@@ -5727,12 +5727,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '191'
-  :file: data/wmo-191.yaml
+    series: GAW
+  :file: data/wmo-gaw-191.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '191'
-    series: GAW
-  :file: data/wmo-gaw-191.yaml
+  :file: data/wmo-191.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '191'
@@ -5755,12 +5755,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '193'
-  :file: data/wmo-193.yaml
+    series: GAW
+  :file: data/wmo-gaw-193.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '193'
-    series: GAW
-  :file: data/wmo-gaw-193.yaml
+  :file: data/wmo-193.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '193'
@@ -5769,16 +5769,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '194'
-  :file: data/wmo-194.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '194'
     series: GAW
   :file: data/wmo-gaw-194.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '195'
-  :file: data/wmo-195.yaml
+    number: '194'
+  :file: data/wmo-194.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '195'
@@ -5787,17 +5783,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '195'
+  :file: data/wmo-195.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '195'
     series: TD
   :file: data/wmo-td-195.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '196'
-  :file: data/wmo-196.yaml
+    series: GAW
+  :file: data/wmo-gaw-196.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '196'
-    series: GAW
-  :file: data/wmo-gaw-196.yaml
+  :file: data/wmo-196.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '196'
@@ -5868,17 +5868,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '20'
+    series: JCOMM
+  :file: data/wmo-jcomm-20.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '20'
   :file: data/wmo-20.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '20'
     series: GAW
   :file: data/wmo-gaw-20.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '20'
-    series: JCOMM
-  :file: data/wmo-jcomm-20.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '20'
@@ -6023,17 +6023,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '21'
+    series: JCOMM
+  :file: data/wmo-jcomm-21.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '21'
   :file: data/wmo-21.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '21'
     series: GAW
   :file: data/wmo-gaw-21.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '21'
-    series: JCOMM
-  :file: data/wmo-jcomm-21.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '21'
@@ -6175,10 +6175,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '22'
-  :file: data/wmo-22.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '22'
     series: GAW
   :file: data/wmo-gaw-22.yaml
 - :id:
@@ -6186,6 +6182,10 @@
     number: '22'
     series: JCOMM
   :file: data/wmo-jcomm-22.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '22'
+  :file: data/wmo-22.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '22'
@@ -6278,12 +6278,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '226'
-  :file: data/wmo-226.yaml
+    series: GAW
+  :file: data/wmo-gaw-226.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '226'
-    series: GAW
-  :file: data/wmo-gaw-226.yaml
+  :file: data/wmo-226.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '226'
@@ -6292,12 +6292,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '227'
-  :file: data/wmo-227.yaml
+    series: GAW
+  :file: data/wmo-gaw-227.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '227'
-    series: GAW
-  :file: data/wmo-gaw-227.yaml
+  :file: data/wmo-227.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '227'
@@ -6334,10 +6334,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '23'
-  :file: data/wmo-23.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '23'
     series: GAW
   :file: data/wmo-gaw-23.yaml
 - :id:
@@ -6345,6 +6341,10 @@
     number: '23'
     series: JCOMM
   :file: data/wmo-jcomm-23.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '23'
+  :file: data/wmo-23.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '23'
@@ -6488,10 +6488,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '24'
-  :file: data/wmo-24.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '24'
     series: GAW
   :file: data/wmo-gaw-24.yaml
 - :id:
@@ -6499,6 +6495,10 @@
     number: '24'
     series: JCOMM
   :file: data/wmo-jcomm-24.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '24'
+  :file: data/wmo-24.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '24'
@@ -6640,7 +6640,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '25'
-  :file: data/wmo-25.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-25.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '25'
@@ -6649,8 +6650,7 @@
 - :id:
     _type: pubid:wmo:publication
     number: '25'
-    series: JCOMM
-  :file: data/wmo-jcomm-25.yaml
+  :file: data/wmo-25.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '25'
@@ -6811,10 +6811,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '26'
-  :file: data/wmo-26.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '26'
     series: GAW
   :file: data/wmo-gaw-26.yaml
 - :id:
@@ -6822,6 +6818,10 @@
     number: '26'
     series: JCOMM
   :file: data/wmo-jcomm-26.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '26'
+  :file: data/wmo-26.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '26'
@@ -6960,17 +6960,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '27'
+    series: JCOMM
+  :file: data/wmo-jcomm-27.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '27'
   :file: data/wmo-27.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '27'
     series: GAW
   :file: data/wmo-gaw-27.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '27'
-    series: JCOMM
-  :file: data/wmo-jcomm-27.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '27'
@@ -7109,17 +7109,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '28'
+    series: JCOMM
+  :file: data/wmo-jcomm-28.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '28'
   :file: data/wmo-28.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '28'
     series: GAW
   :file: data/wmo-gaw-28.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '28'
-    series: JCOMM
-  :file: data/wmo-jcomm-28.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '28'
@@ -7259,17 +7259,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '29'
+    series: JCOMM
+  :file: data/wmo-jcomm-29.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '29'
   :file: data/wmo-29.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '29'
     series: GAW
   :file: data/wmo-gaw-29.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '29'
-    series: JCOMM
-  :file: data/wmo-jcomm-29.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '29'
@@ -7428,12 +7428,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '30'
-  :file: data/wmo-30.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-30.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '30'
-    series: JCOMM
-  :file: data/wmo-jcomm-30.yaml
+  :file: data/wmo-30.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '30'
@@ -7613,18 +7613,18 @@
 - :id:
     _type: pubid:wmo:publication
     number: '31'
+    series: JCOMM
+    volume: IV
+  :file: data/wmo-jcomm-31-vol-iv.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '31'
   :file: data/wmo-31.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '31'
     series: GAW
   :file: data/wmo-gaw-31.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '31'
-    series: JCOMM
-    volume: IV
-  :file: data/wmo-jcomm-31-vol-iv.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '31'
@@ -7765,17 +7765,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '32'
+    series: JCOMM
+  :file: data/wmo-jcomm-32.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '32'
   :file: data/wmo-32.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '32'
     series: GAW
   :file: data/wmo-gaw-32.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '32'
-    series: JCOMM
-  :file: data/wmo-jcomm-32.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '32'
@@ -7910,6 +7910,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '33'
+    series: JCOMM
+  :file: data/wmo-jcomm-33.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '33'
     volume: I
   :file: data/wmo-33-vol-i.yaml
 - :id:
@@ -7922,11 +7927,6 @@
     number: '33'
     series: GAW
   :file: data/wmo-gaw-33.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '33'
-    series: JCOMM
-  :file: data/wmo-jcomm-33.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '33'
@@ -8025,10 +8025,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '34'
-  :file: data/wmo-34.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '34'
     series: GAW
   :file: data/wmo-gaw-34.yaml
 - :id:
@@ -8036,6 +8032,10 @@
     number: '34'
     series: JCOMM
   :file: data/wmo-jcomm-34.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '34'
+  :file: data/wmo-34.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '34'
@@ -8135,13 +8135,13 @@
 - :id:
     _type: pubid:wmo:publication
     number: '35'
-    series: GAW
-  :file: data/wmo-gaw-35.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-35.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '35'
-    series: JCOMM
-  :file: data/wmo-jcomm-35.yaml
+    series: GAW
+  :file: data/wmo-gaw-35.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '35'
@@ -8236,6 +8236,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '36'
+    series: JCOMM
+  :file: data/wmo-jcomm-36.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '36'
   :file: data/wmo-36.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -8243,11 +8248,6 @@
     series: GAW
     volume: I
   :file: data/wmo-gaw-36-vol-i.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '36'
-    series: JCOMM
-  :file: data/wmo-jcomm-36.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '36'
@@ -8352,10 +8352,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '37'
-  :file: data/wmo-37.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '37'
     series: GAW
   :file: data/wmo-gaw-37.yaml
 - :id:
@@ -8363,6 +8359,10 @@
     number: '37'
     series: JCOMM
   :file: data/wmo-jcomm-37.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '37'
+  :file: data/wmo-37.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '37'
@@ -8461,10 +8461,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '38'
-  :file: data/wmo-38.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '38'
     series: GAW
   :file: data/wmo-gaw-38.yaml
 - :id:
@@ -8472,6 +8468,10 @@
     number: '38'
     series: JCOMM
   :file: data/wmo-jcomm-38.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '38'
+  :file: data/wmo-38.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '38'
@@ -8566,17 +8566,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '39'
+    series: JCOMM
+  :file: data/wmo-jcomm-39.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '39'
   :file: data/wmo-39.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '39'
     series: GAW
   :file: data/wmo-gaw-39.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '39'
-    series: JCOMM
-  :file: data/wmo-jcomm-39.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '39'
@@ -8690,10 +8690,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '40'
-  :file: data/wmo-40.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '40'
     series: GAW
   :file: data/wmo-gaw-40.yaml
 - :id:
@@ -8701,6 +8697,10 @@
     number: '40'
     series: JCOMM
   :file: data/wmo-jcomm-40.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '40'
+  :file: data/wmo-40.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '40'
@@ -8796,10 +8796,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '41'
-  :file: data/wmo-41.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '41'
     series: GAW
     volume: II
   :file: data/wmo-gaw-41-vol-ii.yaml
@@ -8808,6 +8804,10 @@
     number: '41'
     series: JCOMM
   :file: data/wmo-jcomm-41.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '41'
+  :file: data/wmo-41.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '41'
@@ -8901,10 +8901,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '42'
-  :file: data/wmo-42.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '42'
     series: GAW
   :file: data/wmo-gaw-42.yaml
 - :id:
@@ -8912,6 +8908,10 @@
     number: '42'
     series: JCOMM
   :file: data/wmo-jcomm-42.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '42'
+  :file: data/wmo-42.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '42'
@@ -9006,10 +9006,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '43'
-  :file: data/wmo-43.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '43'
     series: GAW
   :file: data/wmo-gaw-43.yaml
 - :id:
@@ -9017,6 +9013,10 @@
     number: '43'
     series: JCOMM
   :file: data/wmo-jcomm-43.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '43'
+  :file: data/wmo-43.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '43'
@@ -9115,10 +9115,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '44'
-  :file: data/wmo-44.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '44'
     series: GAW
   :file: data/wmo-gaw-44.yaml
 - :id:
@@ -9126,6 +9122,10 @@
     number: '44'
     series: JCOMM
   :file: data/wmo-jcomm-44.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '44'
+  :file: data/wmo-44.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '44'
@@ -9224,12 +9224,23 @@
 - :id:
     _type: pubid:wmo:publication
     number: '45'
-  :file: data/wmo-45.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-45.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: GAW
+    volume: IV
+  :file: data/wmo-gaw-45-vol-iv.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '45'
     series: TD
   :file: data/wmo-gaw-27.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '45'
+  :file: data/wmo-45.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '45'
@@ -9248,17 +9259,6 @@
     series: GAW
     volume: III
   :file: data/wmo-gaw-45-vol-iii.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '45'
-    series: GAW
-    volume: IV
-  :file: data/wmo-gaw-45-vol-iv.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '45'
-    series: JCOMM
-  :file: data/wmo-jcomm-45.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '450'
@@ -9352,7 +9352,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '46'
-  :file: data/wmo-46.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-46.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '46'
@@ -9361,8 +9362,7 @@
 - :id:
     _type: pubid:wmo:publication
     number: '46'
-    series: JCOMM
-  :file: data/wmo-jcomm-46.yaml
+  :file: data/wmo-46.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '46'
@@ -9461,7 +9461,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '47'
-  :file: data/wmo-47.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-47.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '47'
@@ -9470,8 +9471,7 @@
 - :id:
     _type: pubid:wmo:publication
     number: '47'
-    series: JCOMM
-  :file: data/wmo-jcomm-47.yaml
+  :file: data/wmo-47.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '47'
@@ -9578,6 +9578,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '48'
+    series: JCOMM
+  :file: data/wmo-jcomm-48.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '48'
     volume: I
   :file: data/wmo-48-vol-i.yaml
 - :id:
@@ -9585,11 +9590,6 @@
     number: '48'
     series: GAW
   :file: data/wmo-gaw-48.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '48'
-    series: JCOMM
-  :file: data/wmo-jcomm-48.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '48'
@@ -9683,6 +9683,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '49'
+    series: JCOMM
+  :file: data/wmo-jcomm-49.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '49'
+    series: GAW
+    volume: II
+  :file: data/wmo-gaw-49-vol-ii.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '49'
     edition: '2011'
     volume: IV
   :file: data/wmo-49-ed2011-vol-iv.yaml
@@ -9713,17 +9724,6 @@
     series: GAW
     volume: I
   :file: data/wmo-gaw-49-vol-i.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '49'
-    series: GAW
-    volume: II
-  :file: data/wmo-gaw-49-vol-ii.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '49'
-    series: JCOMM
-  :file: data/wmo-jcomm-49.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '490'
@@ -9819,6 +9819,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '5'
+    series: JCOMM
+  :file: data/wmo-jcomm-5.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '5'
   :file: data/wmo-5.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -9828,22 +9833,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '5'
-    series: JCOMM
-  :file: data/wmo-jcomm-5.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '5'
     series: TD
   :file: data/wmo-td-5.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '50'
-  :file: data/wmo-50.yaml
+    series: GAW
+  :file: data/wmo-gaw-50.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '50'
-    series: GAW
-  :file: data/wmo-gaw-50.yaml
+  :file: data/wmo-50.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '50'
@@ -9934,17 +9934,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '51'
+    series: JCOMM
+  :file: data/wmo-jcomm-51.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '51'
   :file: data/wmo-51.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '51'
     series: GAW
   :file: data/wmo-gaw-51.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '51'
-    series: JCOMM
-  :file: data/wmo-jcomm-51.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '51'
@@ -10049,6 +10049,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '52'
+    series: JCOMM
+  :file: data/wmo-jcomm-52.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '52'
   :file: data/wmo-52.yaml
 - :id:
     _type: pubid:wmo:publication
@@ -10056,11 +10061,6 @@
     series: GAW
     volume: I
   :file: data/wmo-gaw-52-vol-i.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '52'
-    series: JCOMM
-  :file: data/wmo-jcomm-52.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '52'
@@ -10145,17 +10145,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '53'
+    series: JCOMM
+  :file: data/wmo-jcomm-53.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '53'
   :file: data/wmo-53.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '53'
     series: GAW
   :file: data/wmo-gaw-53.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '53'
-    series: JCOMM
-  :file: data/wmo-jcomm-53.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '53'
@@ -10254,7 +10254,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '54'
-  :file: data/wmo-54.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-54.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '54'
@@ -10264,8 +10265,7 @@
 - :id:
     _type: pubid:wmo:publication
     number: '54'
-    series: JCOMM
-  :file: data/wmo-jcomm-54.yaml
+  :file: data/wmo-54.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '54'
@@ -10366,7 +10366,8 @@
 - :id:
     _type: pubid:wmo:publication
     number: '55'
-  :file: data/wmo-55.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-55.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '55'
@@ -10375,8 +10376,7 @@
 - :id:
     _type: pubid:wmo:publication
     number: '55'
-    series: JCOMM
-  :file: data/wmo-jcomm-55.yaml
+  :file: data/wmo-55.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '55'
@@ -10675,12 +10675,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '58'
-  :file: data/wmo-58.yaml
+    series: GAW
+  :file: data/wmo-gaw-58.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '58'
-    series: GAW
-  :file: data/wmo-gaw-58.yaml
+  :file: data/wmo-58.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '58'
@@ -10780,10 +10780,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '59'
-  :file: data/wmo-59.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '59'
     series: TD
   :file: data/wmo-gaw-31.yaml
 - :id:
@@ -10791,6 +10787,10 @@
     number: '59'
     series: GAW
   :file: data/wmo-gaw-59.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '59'
+  :file: data/wmo-59.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '59'
@@ -10884,17 +10884,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '6'
+    series: JCOMM
+  :file: data/wmo-jcomm-6.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '6'
   :file: data/wmo-6.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '6'
     series: GAW
   :file: data/wmo-gaw-6.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '6'
-    series: JCOMM
-  :file: data/wmo-jcomm-6.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '6'
@@ -11115,12 +11115,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '62'
-  :file: data/wmo-62.yaml
+    series: GAW
+  :file: data/wmo-gaw-62.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '62'
-    series: GAW
-  :file: data/wmo-gaw-62.yaml
+  :file: data/wmo-62.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '62'
@@ -11464,12 +11464,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '650'
-  :file: data/wmo-650.yaml
+    series: TD
+  :file: data/wmo-gaw-100.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '650'
-    series: TD
-  :file: data/wmo-gaw-100.yaml
+  :file: data/wmo-650.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '651'
@@ -11543,21 +11543,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '658'
-  :file: data/wmo-658.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '658'
     series: TD
   :file: data/wmo-gaw-102.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '659'
-  :file: data/wmo-659.yaml
+    number: '658'
+  :file: data/wmo-658.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '659'
     series: TD
   :file: data/wmo-gaw-101.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '659'
+  :file: data/wmo-659.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '66'
@@ -11666,12 +11666,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '67'
-  :file: data/wmo-67.yaml
+    series: TD
+  :file: data/wmo-gaw-29.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '67'
-    series: TD
-  :file: data/wmo-gaw-29.yaml
+  :file: data/wmo-67.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '67'
@@ -11766,12 +11766,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '679'
-  :file: data/wmo-679.yaml
+    series: TD
+  :file: data/wmo-gaw-103.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '679'
-    series: TD
-  :file: data/wmo-gaw-103.yaml
+  :file: data/wmo-679.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '68'
@@ -11871,21 +11871,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '689'
-  :file: data/wmo-689.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '689'
     series: TD
   :file: data/wmo-gaw-104.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '69'
-  :file: data/wmo-69.yaml
+    number: '689'
+  :file: data/wmo-689.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '69'
     series: GAW
   :file: data/wmo-gaw-69.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '69'
+  :file: data/wmo-69.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '69'
@@ -11984,12 +11984,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '7'
-  :file: data/wmo-7.yaml
+    series: JCOMM
+  :file: data/wmo-jcomm-7.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '7'
-    series: JCOMM
-  :file: data/wmo-jcomm-7.yaml
+  :file: data/wmo-7.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '7'
@@ -11998,12 +11998,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '70'
-  :file: data/wmo-70.yaml
+    series: GAW
+  :file: data/wmo-gaw-70.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '70'
-    series: GAW
-  :file: data/wmo-gaw-70.yaml
+  :file: data/wmo-70.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '70'
@@ -12108,12 +12108,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '71'
-  :file: data/wmo-71.yaml
+    series: GAW
+  :file: data/wmo-gaw-71.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '71'
-    series: GAW
-  :file: data/wmo-gaw-71.yaml
+  :file: data/wmo-71.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '71'
@@ -12122,12 +12122,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '710'
-  :file: data/wmo-710.yaml
+    series: TD
+  :file: data/wmo-gaw-107.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '710'
-    series: TD
-  :file: data/wmo-gaw-107.yaml
+  :file: data/wmo-710.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '711'
@@ -12194,12 +12194,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '718'
-  :file: data/wmo-718.yaml
+    series: TD
+  :file: data/wmo-gaw-105.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '718'
-    series: TD
-  :file: data/wmo-gaw-105.yaml
+  :file: data/wmo-718.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '719'
@@ -12212,12 +12212,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '72'
-  :file: data/wmo-72.yaml
+    series: GAW
+  :file: data/wmo-gaw-72.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '72'
-    series: GAW
-  :file: data/wmo-gaw-72.yaml
+  :file: data/wmo-72.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '72'
@@ -12272,12 +12272,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '725'
-  :file: data/wmo-725.yaml
+    series: TD
+  :file: data/wmo-gaw-108.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '725'
-    series: TD
-  :file: data/wmo-gaw-108.yaml
+  :file: data/wmo-725.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '726'
@@ -12307,12 +12307,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '73'
-  :file: data/wmo-73.yaml
+    series: GAW
+  :file: data/wmo-gaw-73.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '73'
-    series: GAW
-  :file: data/wmo-gaw-73.yaml
+  :file: data/wmo-73.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '73'
@@ -12351,12 +12351,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '733'
-  :file: data/wmo-733.yaml
+    series: TD
+  :file: data/wmo-gaw-109.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '733'
-    series: TD
-  :file: data/wmo-gaw-109.yaml
+  :file: data/wmo-733.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '734'
@@ -12410,12 +12410,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '74'
-  :file: data/wmo-74.yaml
+    series: GAW
+  :file: data/wmo-gaw-74.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '74'
-    series: GAW
-  :file: data/wmo-gaw-74.yaml
+  :file: data/wmo-74.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '74'
@@ -12503,12 +12503,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '75'
-  :file: data/wmo-75.yaml
+    series: GAW
+  :file: data/wmo-gaw-75.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '75'
-    series: GAW
-  :file: data/wmo-gaw-75.yaml
+  :file: data/wmo-75.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '75'
@@ -12557,21 +12557,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '755'
-  :file: data/wmo-755.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '755'
     series: TD
   :file: data/wmo-gaw-110.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '756'
-  :file: data/wmo-756.yaml
+    number: '755'
+  :file: data/wmo-755.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '756'
     series: TD
   :file: data/wmo-gaw-111.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '756'
+  :file: data/wmo-756.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '757'
@@ -12597,12 +12597,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '76'
-  :file: data/wmo-76.yaml
+    series: GAW
+  :file: data/wmo-gaw-76.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '76'
-    series: GAW
-  :file: data/wmo-gaw-76.yaml
+  :file: data/wmo-76.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '76'
@@ -12691,12 +12691,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '77'
-  :file: data/wmo-77.yaml
+    series: TD
+  :file: data/wmo-gaw-35.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '77'
-    series: TD
-  :file: data/wmo-gaw-35.yaml
+  :file: data/wmo-77.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '77'
@@ -12773,12 +12773,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '777'
-  :file: data/wmo-777.yaml
+    series: TD
+  :file: data/wmo-gaw-106.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '777'
-    series: TD
-  :file: data/wmo-gaw-106.yaml
+  :file: data/wmo-777.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '778'
@@ -12800,12 +12800,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '78'
-  :file: data/wmo-78.yaml
+    series: GAW
+  :file: data/wmo-gaw-78.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '78'
-    series: GAW
-  :file: data/wmo-gaw-78.yaml
+  :file: data/wmo-78.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '78'
@@ -12823,12 +12823,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '781'
-  :file: data/wmo-781.yaml
+    series: TD
+  :file: data/wmo-gaw-112.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '781'
-    series: TD
-  :file: data/wmo-gaw-112.yaml
+  :file: data/wmo-781.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '782'
@@ -12878,12 +12878,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '787'
-  :file: data/wmo-787.yaml
+    series: TD
+  :file: data/wmo-gaw-114.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '787'
-    series: TD
-  :file: data/wmo-gaw-114.yaml
+  :file: data/wmo-787.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '788'
@@ -12905,12 +12905,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '79'
-  :file: data/wmo-79.yaml
+    series: GAW
+  :file: data/wmo-gaw-79.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '79'
-    series: GAW
-  :file: data/wmo-gaw-79.yaml
+  :file: data/wmo-79.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '79'
@@ -13009,6 +13009,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '8'
+    series: JCOMM
+  :file: data/wmo-jcomm-8.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '8'
     edition: 2021/2018
   :file: data/wmo-8-ed2021-2018.yaml
 - :id:
@@ -13053,22 +13058,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '8'
-    series: JCOMM
-  :file: data/wmo-jcomm-8.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '8'
     series: TD
   :file: data/wmo-td-8.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '80'
-  :file: data/wmo-80.yaml
+    series: GAW
+  :file: data/wmo-gaw-80.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '80'
-    series: GAW
-  :file: data/wmo-gaw-80.yaml
+  :file: data/wmo-80.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '80'
@@ -13086,21 +13086,21 @@
 - :id:
     _type: pubid:wmo:publication
     number: '801'
-  :file: data/wmo-801.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '801'
     series: TD
   :file: data/wmo-gaw-115.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '802'
-  :file: data/wmo-802.yaml
+    number: '801'
+  :file: data/wmo-801.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '802'
     series: TD
   :file: data/wmo-gaw-113.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '802'
+  :file: data/wmo-802.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '803'
@@ -13126,12 +13126,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '806'
-  :file: data/wmo-806.yaml
+    series: TD
+  :file: data/wmo-gaw-117-vol-ii.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '806'
-    series: TD
-  :file: data/wmo-gaw-117-vol-ii.yaml
+  :file: data/wmo-806.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '807'
@@ -13162,12 +13162,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '81'
-  :file: data/wmo-81.yaml
+    series: GAW
+  :file: data/wmo-gaw-81.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '81'
-    series: GAW
-  :file: data/wmo-gaw-81.yaml
+  :file: data/wmo-81.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '81'
@@ -13261,12 +13261,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '82'
-  :file: data/wmo-82.yaml
+    series: GAW
+  :file: data/wmo-gaw-82.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '82'
-    series: GAW
-  :file: data/wmo-gaw-82.yaml
+  :file: data/wmo-82.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '82'
@@ -13284,12 +13284,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '821'
-  :file: data/wmo-821.yaml
+    series: TD
+  :file: data/wmo-gaw-121.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '821'
-    series: TD
-  :file: data/wmo-gaw-121.yaml
+  :file: data/wmo-821.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '822'
@@ -13338,16 +13338,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '827'
-  :file: data/wmo-827.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '827'
     series: TD
   :file: data/wmo-gaw-118.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '828'
-  :file: data/wmo-828.yaml
+    number: '827'
+  :file: data/wmo-827.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '828'
@@ -13355,8 +13351,8 @@
   :file: data/wmo-gaw-119.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '829'
-  :file: data/wmo-829.yaml
+    number: '828'
+  :file: data/wmo-828.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '829'
@@ -13364,13 +13360,17 @@
   :file: data/wmo-gaw-122.yaml
 - :id:
     _type: pubid:wmo:publication
-    number: '83'
-  :file: data/wmo-83.yaml
+    number: '829'
+  :file: data/wmo-829.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '83'
     series: GAW
   :file: data/wmo-gaw-83.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '83'
+  :file: data/wmo-83.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '83'
@@ -13470,12 +13470,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '84'
-  :file: data/wmo-84.yaml
+    series: GAW
+  :file: data/wmo-gaw-84.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '84'
-    series: GAW
-  :file: data/wmo-gaw-84.yaml
+  :file: data/wmo-84.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '84'
@@ -13576,12 +13576,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '85'
-  :file: data/wmo-85.yaml
+    series: GAW
+  :file: data/wmo-gaw-85.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '85'
-    series: GAW
-  :file: data/wmo-gaw-85.yaml
+  :file: data/wmo-85.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '85'
@@ -13671,12 +13671,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '86'
-  :file: data/wmo-86.yaml
+    series: GAW
+  :file: data/wmo-gaw-86.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '86'
-    series: GAW
-  :file: data/wmo-gaw-86.yaml
+  :file: data/wmo-86.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '86'
@@ -13770,12 +13770,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '87'
-  :file: data/wmo-87.yaml
+    series: GAW
+  :file: data/wmo-gaw-87.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '87'
-    series: GAW
-  :file: data/wmo-gaw-87.yaml
+  :file: data/wmo-87.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '87'
@@ -13875,12 +13875,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '88'
-  :file: data/wmo-88.yaml
+    series: GAW
+  :file: data/wmo-gaw-88.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '88'
-    series: GAW
-  :file: data/wmo-gaw-88.yaml
+  :file: data/wmo-88.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '88'
@@ -13915,12 +13915,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '884'
-  :file: data/wmo-884.yaml
+    series: TD
+  :file: data/wmo-gaw-126.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '884'
-    series: TD
-  :file: data/wmo-gaw-126.yaml
+  :file: data/wmo-884.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '885'
@@ -13964,12 +13964,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '89'
-  :file: data/wmo-89.yaml
+    series: GAW
+  :file: data/wmo-gaw-89.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '89'
-    series: GAW
-  :file: data/wmo-gaw-89.yaml
+  :file: data/wmo-89.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '89'
@@ -14014,12 +14014,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '894'
-  :file: data/wmo-894.yaml
+    series: TD
+  :file: data/wmo-gaw-120.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '894'
-    series: TD
-  :file: data/wmo-gaw-120.yaml
+  :file: data/wmo-894.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '895'
@@ -14050,12 +14050,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '898'
-  :file: data/wmo-898.yaml
+    series: TD
+  :file: data/wmo-gaw-124.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '898'
-    series: TD
-  :file: data/wmo-gaw-124.yaml
+  :file: data/wmo-898.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '899'
@@ -14065,6 +14065,11 @@
     number: '899'
     series: TD
   :file: data/wmo-td-899.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '9'
+    series: JCOMM
+  :file: data/wmo-jcomm-9.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '9'
@@ -14102,22 +14107,17 @@
 - :id:
     _type: pubid:wmo:publication
     number: '9'
-    series: JCOMM
-  :file: data/wmo-jcomm-9.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '9'
     series: TD
   :file: data/wmo-td-9.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '90'
-  :file: data/wmo-90.yaml
+    series: GAW
+  :file: data/wmo-gaw-90.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '90'
-    series: GAW
-  :file: data/wmo-gaw-90.yaml
+  :file: data/wmo-90.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '90'
@@ -14190,12 +14190,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '907'
-  :file: data/wmo-907.yaml
+    series: TD
+  :file: data/wmo-gaw-129.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '907'
-    series: TD
-  :file: data/wmo-gaw-129.yaml
+  :file: data/wmo-907.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '908'
@@ -14217,6 +14217,11 @@
 - :id:
     _type: pubid:wmo:publication
     number: '91'
+    series: GAW
+  :file: data/wmo-gaw-91.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '91'
     volume: I
   :file: data/wmo-91-vol-i.yaml
 - :id:
@@ -14224,11 +14229,6 @@
     number: '91'
     volume: II
   :file: data/wmo-91-vol-ii.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '91'
-    series: GAW
-  :file: data/wmo-gaw-91.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '91'
@@ -14309,12 +14309,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '918'
-  :file: data/wmo-918.yaml
+    series: TD
+  :file: data/wmo-gaw-128.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '918'
-    series: TD
-  :file: data/wmo-gaw-128.yaml
+  :file: data/wmo-918.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '919'
@@ -14327,12 +14327,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '92'
-  :file: data/wmo-92.yaml
+    series: GAW
+  :file: data/wmo-gaw-92.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '92'
-    series: GAW
-  :file: data/wmo-gaw-92.yaml
+  :file: data/wmo-92.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '92'
@@ -14350,12 +14350,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '921'
-  :file: data/wmo-921.yaml
+    series: TD
+  :file: data/wmo-gaw-127.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '921'
-    series: TD
-  :file: data/wmo-gaw-127.yaml
+  :file: data/wmo-921.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '922'
@@ -14395,12 +14395,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '926'
-  :file: data/wmo-926.yaml
+    series: TD
+  :file: data/wmo-gaw-130.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '926'
-    series: TD
-  :file: data/wmo-gaw-130.yaml
+  :file: data/wmo-926.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '927'
@@ -14431,12 +14431,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '93'
-  :file: data/wmo-93.yaml
+    series: GAW
+  :file: data/wmo-gaw-93.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '93'
-    series: GAW
-  :file: data/wmo-gaw-93.yaml
+  :file: data/wmo-93.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '93'
@@ -14509,12 +14509,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '937'
-  :file: data/wmo-937.yaml
+    series: TD
+  :file: data/wmo-gaw-123.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '937'
-    series: TD
-  :file: data/wmo-gaw-123.yaml
+  :file: data/wmo-937.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '938'
@@ -14536,12 +14536,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '94'
-  :file: data/wmo-94.yaml
+    series: GAW
+  :file: data/wmo-gaw-94.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '94'
-    series: GAW
-  :file: data/wmo-gaw-94.yaml
+  :file: data/wmo-94.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '94'
@@ -14577,12 +14577,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '943'
-  :file: data/wmo-943.yaml
+    series: TD
+  :file: data/wmo-gaw-116.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '943'
-    series: TD
-  :file: data/wmo-gaw-116.yaml
+  :file: data/wmo-943.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '944'
@@ -14622,12 +14622,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '948'
-  :file: data/wmo-948.yaml
+    series: TD
+  :file: data/wmo-gaw-131.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '948'
-    series: TD
-  :file: data/wmo-gaw-131.yaml
+  :file: data/wmo-948.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '949'
@@ -14668,12 +14668,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '952'
-  :file: data/wmo-952.yaml
+    series: TD
+  :file: data/wmo-gaw-132.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '952'
-    series: TD
-  :file: data/wmo-gaw-132.yaml
+  :file: data/wmo-952.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '953'
@@ -14704,12 +14704,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '956'
-  :file: data/wmo-956.yaml
+    series: TD
+  :file: data/wmo-gaw-133.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '956'
-    series: TD
-  :file: data/wmo-gaw-133.yaml
+  :file: data/wmo-956.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '957'
@@ -14740,10 +14740,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '96'
-  :file: data/wmo-96.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '96'
     series: TD
   :file: data/wmo-gaw-36-vol-i.yaml
 - :id:
@@ -14751,6 +14747,10 @@
     number: '96'
     series: GAW
   :file: data/wmo-gaw-96.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '96'
+  :file: data/wmo-96.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '960'
@@ -14839,12 +14839,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '97'
-  :file: data/wmo-97.yaml
+    series: GAW
+  :file: data/wmo-gaw-97.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '97'
-    series: GAW
-  :file: data/wmo-gaw-97.yaml
+  :file: data/wmo-97.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '97'
@@ -14943,12 +14943,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '98'
-  :file: data/wmo-98.yaml
+    series: GAW
+  :file: data/wmo-gaw-98.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '98'
-    series: GAW
-  :file: data/wmo-gaw-98.yaml
+  :file: data/wmo-98.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '98'
@@ -14957,12 +14957,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '980'
-  :file: data/wmo-980.yaml
+    series: TD
+  :file: data/wmo-gaw-134.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '980'
-    series: TD
-  :file: data/wmo-gaw-134.yaml
+  :file: data/wmo-980.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '981'
@@ -15047,12 +15047,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '99'
-  :file: data/wmo-99.yaml
+    series: GAW
+  :file: data/wmo-gaw-99.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '99'
-    series: GAW
-  :file: data/wmo-gaw-99.yaml
+  :file: data/wmo-99.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '99'
