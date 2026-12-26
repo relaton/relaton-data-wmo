@@ -136,6 +136,11 @@
   :file: data/wmo-gaw-136-vol-ii.yaml
 - :id:
     _type: pubid:wmo:publication
+    number: '1008'
+    series: TD
+  :file: data/wmo-gaw-136-vol-i.yaml
+- :id:
+    _type: pubid:wmo:publication
     number: '1009'
   :file: data/wmo-1009.yaml
 - :id:
@@ -4816,6 +4821,21 @@
   :file: data/wmo-gaw-45-vol-iv.yaml
 - :id:
     _type: pubid:wmo:publication
+    number: '151'
+    series: TD
+  :file: data/wmo-gaw-45-vol-i.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '151'
+    series: TD
+  :file: data/wmo-gaw-45-vol-ii.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '151'
+    series: TD
+  :file: data/wmo-gaw-45-vol-iii.yaml
+- :id:
+    _type: pubid:wmo:publication
     number: '1510'
     series: TD
   :file: data/wmo-td-1510.yaml
@@ -5668,6 +5688,11 @@
     number: '187'
     series: TD
   :file: data/wmo-gaw-49-vol-ii.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '187'
+    series: TD
+  :file: data/wmo-gaw-49-vol-i.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '188'
@@ -13123,6 +13148,11 @@
     number: '805'
     series: TD
   :file: data/wmo-td-805.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '806'
+    series: TD
+  :file: data/wmo-gaw-117-vol-i.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '806'

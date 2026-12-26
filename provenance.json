@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-wmo",
   "workflow": "Crawler",
-  "run_id": "51838051299",
+  "run_id": "51991788548",
   "run_attempt": "1",
-  "source_revision": "c351a3981326d194c39e77b220a447c4e094c77e",
+  "source_revision": "fe1e934c02e1cca4d52fcfd004fb876d1581ee35",
   "crawler": "bundle exec relaton-fetch wmo",
-  "crawled_at": "2026-12-25T19:42:39Z"
+  "crawled_at": "2026-12-26T18:45:41Z"
 }
