@@ -3792,13 +3792,13 @@
 - :id:
     _type: pubid:wmo:publication
     number: '136'
-  :file: data/wmo-136.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '136'
     series: GAW
     volume: I
   :file: data/wmo-gaw-136-vol-i.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '136'
+  :file: data/wmo-136.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '136'
@@ -9260,15 +9260,6 @@
 - :id:
     _type: pubid:wmo:publication
     number: '45'
-    series: TD
-  :file: data/wmo-gaw-27.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '45'
-  :file: data/wmo-45.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '45'
     series: GAW
     volume: I
   :file: data/wmo-gaw-45-vol-i.yaml
@@ -9284,6 +9275,15 @@
     series: GAW
     volume: III
   :file: data/wmo-gaw-45-vol-iii.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '45'
+    series: TD
+  :file: data/wmo-gaw-27.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '45'
+  :file: data/wmo-45.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '450'
@@ -9719,6 +9719,12 @@
 - :id:
     _type: pubid:wmo:publication
     number: '49'
+    series: GAW
+    volume: I
+  :file: data/wmo-gaw-49-vol-i.yaml
+- :id:
+    _type: pubid:wmo:publication
+    number: '49'
     edition: '2011'
     volume: IV
   :file: data/wmo-49-ed2011-vol-iv.yaml
@@ -9743,12 +9749,6 @@
     _type: pubid:wmo:publication
     number: '49'
   :file: data/wmo-49.yaml
-- :id:
-    _type: pubid:wmo:publication
-    number: '49'
-    series: GAW
-    volume: I
-  :file: data/wmo-gaw-49-vol-i.yaml
 - :id:
     _type: pubid:wmo:publication
     number: '490'
